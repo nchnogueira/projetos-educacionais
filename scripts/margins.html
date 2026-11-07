@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Ornamentos Laterais — The Farmer Was Replaced</title>
+<style>
+  body { margin: 0; background: #26322b; color: #d8f3dc; font-family: system-ui, sans-serif; padding: 20px; }
+  .grid { display: flex; flex-wrap: wrap; gap: 14px; }
+  .page { background: #fafcfa; padding: 6px; border: 1px solid #52b788; }
+  .page small { display: block; color: #1b4332; text-align: center; font-family: monospace; }
+  canvas { width: 180px; height: auto; display: block; background: #ffffff; }
+</style>
+</head>
+<body>
+<h2>Pré-visualização — 15 pares de margens (esquerda e direita)</h2>
+<div class="grid" id="g"></div>
+<script src="art_farmer.js"></script>
+<script>
+  const g = document.getElementById('g');
+  for (let i = 1; i <= 15; i++) {
+    for (const side of ['left', 'right']) {
+      const d = document.createElement('div'); d.className = 'page';
+      const c = document.createElement('canvas');
+      drawMargin(c, side === 'left' ? i + 100 : i, side);
+      const s = document.createElement('small'); s.textContent = `${side}_${i}.png`;
+      d.appendChild(c); d.appendChild(s); g.appendChild(d);
+    }
+  }
+</script>
+</body>
+</html>
