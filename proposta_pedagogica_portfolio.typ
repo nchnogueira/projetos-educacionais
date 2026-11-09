@@ -151,7 +151,7 @@
 )[
   #set text(size: 10pt)
   #set par(justify: true, leading: 0.55em, spacing: 0.6em, first-line-indent: 0cm)
-          *RESUMO:* O presente documento sistematiza o desenho metodológico, a fundamentação teórica e o alinhamento normativo de uma proposta autoral de oficina colaborativa de introdução à programação textual destinada a estudantes do Ensino Fundamental (Anos Finais), concebida para períodos subsequentes a ciclos avaliativos, semanas temáticas ou módulos eletivos interdisciplinares. A proposta aproveita o lançamento da versão para dispositivos móveis (Android e iOS) do jogo de simulação e automação rural _The Farmer Was Replaced_, ambiente no qual os comandos manuais são eliminados e o manejo da propriedade é operado por um drone agrícola autônomo programável em sintaxe didática de Python. Fundamentada na convergência entre a pedagogia crítica de Paulo Freire e o construcionismo de Seymour Papert, articulados por Paulo Blikstein, José Armando Valente, Maria Candida Moraes, André Raabe e Jeannette Wing, a iniciativa concebe a tecnologia como instrumento de emancipação e autoria cognitiva, superando o currículo oculto da passividade digital por meio do ciclo reflexivo de descrição, execução e depuração de algoritmos. A intervenção está estruturada em quatro tempos de aula sob a dinâmica de programação em pares (_Pair Programming_) e organiza-se em torno de cinco culturas interdependentes que articulam o pensamento computacional a restrições agronômicas e ecológicas: Grama (ciclo contínuo while True: e varredura matricial com or i in range()), Arbusto (catálogos de constantes Entities., verificação de maturação com can_harvest() e zoneamento territorial via if/else), Cenoura (gestão da cadeia de insumos feno-madeira e controle do efeito interruptor do arado 	ill() mediante a função clear() ou inspeção de solo com get_ground_type()), Árvore (decomposição procedural com funções próprias def, mitigação da penalidade de vizinhança direta via paridade de coordenadas com % 2 em padrão xadrez e irrigação condicional com get_water() e números decimais) e Abóbora (desafio de fusão em Mega-Abóboras $N times N$ com rendimento superlinear e tratamento de degenerações probabilísticas de 20% em Dead_Pumpkin via laços aninhados while not can_harvest():). Demonstra-se a estrita consonância da oficina com as Competências Gerais 2 e 5 da Base Nacional Comum Curricular (BNCC), com os objetivos de letramento científico da área de Ciências da Natureza (em particular a habilidade EF07CI06) e com o rol de habilidades do Complemento à BNCC de Computação (Resolução CNE/CEB nº 1/2022: EF03CO02, EF03CO03, EF04CO02, EF04CO05, EF06CO01, EF06CO02, EF06CO05, EF06CO07, EF07CO01, EF07CO03, EF07CO04, EF07CO05 e EF07CO06). Por fim, detalha-se a viabilidade logística do projeto, que prescinde de laboratórios dedicados de informática ao adotar uma estratégia responsável de BYOD (_Bring Your Own Device_), orienta-se pelo uso ético e legal de licenças de software e apresenta um modelo transparente de planejamento orçamentário para momentos de culminância formativa.
+          *RESUMO:* O presente documento sistematiza o desenho metodológico, a fundamentação teórica e o alinhamento normativo de uma proposta autoral de oficina colaborativa de introdução à programação textual destinada a estudantes do Ensino Fundamental (Anos Finais), concebida para períodos subsequentes a ciclos avaliativos, semanas temáticas ou módulos eletivos interdisciplinares. A proposta aproveita o lançamento da versão para dispositivos móveis (Android e iOS) do jogo de simulação e automação rural _The Farmer Was Replaced_, ambiente no qual os comandos manuais são eliminados e o manejo da propriedade é operado por um drone agrícola autônomo programável em sintaxe didática de Python. Fundamentada na convergência entre a pedagogia crítica de Paulo Freire e o construcionismo de Seymour Papert, articulados por Paulo Blikstein, José Armando Valente, Maria Candida Moraes, André Raabe e Jeannette Wing, a iniciativa concebe a tecnologia como instrumento de emancipação e autoria cognitiva, superando o currículo oculto da passividade digital por meio do ciclo reflexivo de descrição, execução e depuração de algoritmos. A intervenção está estruturada em quatro tempos de aula sob a dinâmica de programação em pares (_Pair Programming_) e organiza-se em torno de cinco culturas interdependentes que articulam o pensamento computacional a restrições agronômicas e ecológicas: Grama (ciclo contínuo while True: e varredura matricial com for i in range()), Arbusto (catálogos de constantes Entities., verificação de maturação com can_harvest() e zoneamento territorial via if/else), Cenoura (gestão da cadeia de insumos feno-madeira e controle do efeito interruptor do arado till() mediante a função clear() ou inspeção de solo com get_ground_type()), Árvore (decomposição procedural com funções próprias def, mitigação da penalidade de vizinhança direta via paridade de coordenadas com % 2 em padrão xadrez e irrigação condicional com get_water() e números decimais) e Abóbora (desafio de fusão em Mega-Abóboras $N times N$ com rendimento superlinear e tratamento de degenerações probabilísticas de 20% em Dead_Pumpkin via laços aninhados while not can_harvest():). Demonstra-se a estrita consonância da oficina com as Competências Gerais 2 e 5 da Base Nacional Comum Curricular (BNCC), com os objetivos de letramento científico da área de Ciências da Natureza (em particular a habilidade EF07CI06) e com o rol de habilidades do Complemento à BNCC de Computação (Resolução CNE/CEB nº 1/2022: EF06CO01, EF06CO02, EF06CO03, EF06CO04, EF06CO07, EF07CO01, EF07CO03, EF07CO04, EF07CO05, EF07CO06, EF08CO05, EF09CO03 e EF09CO04). Por fim, detalha-se a viabilidade logística do projeto, que prescinde de laboratórios dedicados de informática ao adotar uma estratégia responsável de BYOD (_Bring Your Own Device_), orienta-se pelo uso ético e legal de licenças de software e apresenta um modelo transparente de planejamento orçamentário para momentos de culminância formativa.
 
   #v(4pt)
   *Palavras-chave:* Pensamento Computacional. Educação Emancipatória. Construcionismo. Base Nacional Comum Curricular. Ciências da Natureza. Viabilidade Pedagógica.
@@ -291,7 +291,7 @@ No plano normativo nacional, a realização da oficina encontra respaldo direto 
   *5.* Compreender, utilizar e criar tecnologias digitais de informação e comunicação de forma crítica, significativa, reflexiva e ética nas diversas práticas sociais (incluindo as escolares) para se comunicar, acessar e disseminar informações, produzir conhecimentos, resolver problemas e exercer protagonismo e autoria na vida pessoal e coletiva. (BRASIL, 2018, p. 9).
 ]
 
-Ao programar algoritmos próprios em vez de apenas operar aplicativos prontos, materializa-se o compromisso da Educação Integral da BNCC com a formação de sujeitos que "não sejam apenas consumidores, mas produtores conscientes, capazes de atuar com autonomia e responsabilidade" diante dos desafios da cultura digital contemporânea (BRASIL, 2018, p. 14).
+Ao programar algoritmos próprios em vez de apenas operar aplicativos prontos, materializa-se o compromisso da Educação Integral da BNCC (BRASIL, 2018, p. 14), que preconiza a formação de sujeitos com autonomia para tomar decisões, resolver problemas e "atuar com discernimento e responsabilidade nos contextos das culturas digitais", superando a condição de meros usuários passivos da tecnologia.
 
 == Articulação com a Área de Ciências da Natureza nos Anos Finais
 
@@ -301,14 +301,14 @@ A proposição desta oficina a partir da docência em Ciências da Natureza deco
   Portanto, ao longo do Ensino Fundamental, a área de Ciências da Natureza tem um compromisso com o desenvolvimento do *letramento científico*, que envolve a capacidade de compreender e interpretar o mundo (natural, social e tecnológico), mas também de transformá-lo com base nos aportes teóricos e processuais das ciências. (BRASIL, 2018, p. 321).
 ]
 
-Nas orientações metodológicas para o processo investigativo em Ciências da Natureza, o documento normativo explicita que, "na definição e na resolução de problemas, podem ser utilizados dispositivos e aplicativos digitais que viabilizem a coleta e a análise de dados, a simulação e a modelagem de fenômenos e processos" (BRASIL, 2018, p. 323), atendendo às Competências Específicas 3 e 6 da área:
+Nas orientações metodológicas para o processo investigativo em Ciências da Natureza, o documento normativo orienta expressamente a "desenvolver e utilizar ferramentas, inclusive digitais, para coleta, análise e representação de dados [...] simulações, aplicativos etc." e a "desenvolver soluções para problemas cotidianos usando diferentes ferramentas, inclusive digitais" (BRASIL, 2018, p. 323), atendendo às Competências Específicas 3 e 6 da área:
 
 #citacao-longa[
   *3.* Analisar, compreender e explicar características, fenômenos e processos relativos ao mundo natural, social e tecnológico (incluindo o digital), como também as relações que se estabelecem entre eles, exercitando a curiosidade para fazer perguntas, buscar respostas e criar soluções (inclusive tecnológicas) com base nos conhecimentos das Ciências da Natureza. [...]
   *6.* Utilizar diferentes linguagens e tecnologias digitais de informação e comunicação para se comunicar, acessar e disseminar informações, produzir conhecimentos e resolver problemas das Ciências da Natureza de forma crítica, significativa, reflexiva e ética. (BRASIL, 2018, p. 324).
 ]
 
-Nos Anos Finais do Ensino Fundamental, etapa em que "amplia-se a capacidade de abstração e de autonomia de ação e de pensamento dos estudantes, o que possibilita o aprofundamento na compreensão dos fenômenos e na construção de modelos explicativos" (BRASIL, 2018, p. 343), a simulação ecológica e produtiva de _The Farmer Was Replaced_ permite modelar cadeias de dependência de recursos (feno e madeira como insumos para o plantio de cenouras; cenouras como insumo para abóboras; preparo prévio do solo e competição espacial entre árvores adjacentes). Adicionalmente, a própria narrativa e mecânica do jogo trabalha de forma vivencial a habilidade *EF07CI06* do 7º ano do Ensino Fundamental:
+Nos Anos Finais do Ensino Fundamental, etapa em que se percebe uma "ampliação progressiva da capacidade de abstração e da autonomia de ação e de pensamento" (BRASIL, 2018, p. 343), os estudantes são encorajados a explorar interações complexas entre ciência e sociedade. A simulação ecológica e produtiva de _The Farmer Was Replaced_ permite modelar cadeias de dependência de recursos (feno e madeira como insumos para o plantio de cenouras; cenouras como insumo para abóboras; preparo prévio do solo e competição espacial entre árvores adjacentes). Adicionalmente, a própria narrativa e mecânica do jogo trabalha de forma vivencial a habilidade *EF07CI06* do 7º ano do Ensino Fundamental:
 
 #citacao-longa[
   *(EF07CI06)* Discutir e avaliar mudanças econômicas, culturais e sociais, tanto na vida cotidiana quanto no mundo do trabalho, decorrentes do desenvolvimento de novos materiais e tecnologias (como automação e informatização). (BRASIL, 2018, p. 346).
@@ -318,10 +318,10 @@ Nos Anos Finais do Ensino Fundamental, etapa em que "amplia-se a capacidade de a
 
 == Mapeamento das Habilidades do Complemento à BNCC de Computação (Resolução CNE/CEB nº 1/2022)
 
-Com a aprovação do Parecer CNE/CEB nº 2/2022 (BRASIL, 2022a) e a homologação da Resolução CNE/CEB nº 1, de 4 de outubro de 2022 (BRASIL, 2022b), o desenvolvimento do Pensamento Computacional tornou-se diretriz curricular obrigatória na Educação Básica brasileira. A progressão didática desenhada para esta oficina através das cinco culturas agrícolas de _The Farmer Was Replaced_ (Grama, Arbusto, Cenoura, Árvore e Abóbora) contempla de forma orgânica as habilidades oficiais do eixo Pensamento Computacional reproduzidas na íntegra na Tabela 1.
+Com a aprovação do Parecer CNE/CEB nº 2/2022 (BRASIL, 2022a) e a homologação da Resolução CNE/CEB nº 1, de 4 de outubro de 2022 (BRASIL, 2022b), o desenvolvimento do Pensamento Computacional tornou-se diretriz curricular obrigatória na Educação Básica brasileira. A progressão didática desenhada para esta oficina através das cinco culturas agrícolas de _The Farmer Was Replaced_ (Grama, Arbusto, Cenoura, Árvore e Abóbora) contempla de forma orgânica as habilidades oficiais do eixo Pensamento Computacional para os Anos Finais (6º ao 9º ano), reproduzidas na íntegra na Tabela 1.
 
 #figure(
-  caption: [Mapeamento entre as fases da oficina e a íntegra das habilidades da BNCC Computação (Resolução CNE/CEB nº 1/2022).],
+  caption: [Mapeamento entre as fases da oficina e a íntegra das habilidades da BNCC Computação para os Anos Finais (Resolução CNE/CEB nº 1/2022).],
   [
     #set text(font: "Times New Roman", size: 8.5pt)
     #set par(justify: false, leading: 0.48em, spacing: 0.5em, first-line-indent: 0cm)
@@ -342,33 +342,42 @@ Com a aprovação do Parecer CNE/CEB nº 2/2022 (BRASIL, 2022a) e a homologaçã
         [*Aplicação Prática na Oficina (_The Farmer Was Replaced_)*],
       ),
 
-      [*EF03CO02*\ *EF03CO03*],
-      ["(EF03CO02) Compreender o conjunto dos valores verdade e as operações básicas sobre eles (operações lógicas)." / "(EF03CO03) Definir e executar algoritmos que incluam sequências, repetições simples (iteração definida) e seleções (descritos em linguagem natural e/ou pictográfica) para realizar uma tarefa, de forma independente e em colaboração."],
-      [*Fase 1 (Grama):* Avaliação de valores verdade (`True`/`False` em `can_harvest()`) e execução dos primeiros algoritmos com repetição e seleção.],
+      [*EF06CO01*\
+*EF06CO04*],
+      ["(EF06CO01) Reconhecer que entradas e saídas de algoritmos são elementos de tipos de dados." / "(EF06CO04) Compreender a definição de problema como uma relação entre entrada (insumos) e saída (resultado), identificando seus tipos (tipos de dados, por exemplo, número, string, etc.)."],
+      [*Fase 1 (Grama):* Compreensão de entradas e saídas de comandos elementares (`harvest()`, `move()`) e avaliação do retorno booleano (`True`/`False`) da função de inspeção `can_harvest()`.],
 
-      [*EF04CO02*\ *EF04CO05*],
-      ["(EF04CO02) Dominar o conceito de estruturas de dados estáticos homogêneos (matrizes) através da realização de experiências com materiais concretos [...]" / "(EF04CO05) Definir e executar algoritmos que incluem sequências e repetições (iterações definidas e indefinidas, simples e aninhadas) para realizar uma tarefa, de forma independente e em colaboração."],
-      [*Fases 1B e 5:* Varredura da matriz bidimensional da fazenda com laços definidos (`for i in range(get_world_size()):`) e indefinidos (`while True:` e `while not can_harvest():`).],
+      [*EF06CO02*\
+*EF06CO03*],
+      ["(EF06CO02) Formalizar o conceito de tipos de dados como conjuntos." / "(EF06CO03) Identificar que um algoritmo pode ser uma solução genérica para um conjunto de instâncias de um mesmo problema, e usar variáveis (no sentido de parâmetros) para descrever soluções genéricas."],
+      [*Fase 2 (Arbusto):* Manipulação de conjuntos de constantes (`Entities.Bush`, `Grounds.Soil`, `Items.Wood`) e introdução de parâmetros em laços de repetição (`range(get_world_size())`).],
 
-      [*EF06CO01*\ *EF06CO02*],
-      ["(EF06CO01) Reconhecer que entradas e saídas de algoritmos são elementos de tipos de dados." / "(EF06CO02) Formalizar o conceito de tipos de dados como conjuntos."],
-      [*Fase 2 (Arbusto):* Compreensão dos conjuntos de constantes e tipos de dados da linguagem (`Entities.Bush`, `Grounds.Soil`, `Items.Wood`).],
+      [*EF06CO07*],
+      ["(EF06CO07) Identificar problemas de diversas áreas do conhecimento e criar soluções usando a técnica de decomposição de problemas."],
+      [*Fase 3 (Cenoura):* Decomposição da cadeia de dependência agronômica em etapas coordenadas: capina prévia com `clear()`, aragem com `till()` e semeadura condicionada a estoque de insumos.],
 
-      [*EF06CO05*\ *EF06CO07*],
-      ["(EF06CO05) Utilizar uma linguagem visual para descrever soluções de problemas envolvendo instruções básicas de processos (composição, repetição e seleção)." / "(EF06CO07) Identificar problemas de diversas áreas do conhecimento e criar soluções usando a técnica de decomposição de problemas."],
-      [*Fases 2, 3 e 4:* Combinação de repetição e seleção (`if / elif / else`) sobre coordenadas $(x, y)$ e decomposição em subproblemas (funções `def` e etapa `clear()` + `till()`).],
-
-      [*EF07CO01*\ *EF07CO03*],
+      [*EF07CO01*\
+*EF07CO03*],
       ["(EF07CO01) Compreender que automatizar a solução de um problema envolve tanto a definição de dados (representações abstratas da realidade) quanto do processo (algoritmo)." / "(EF07CO03) Criar soluções para problemas envolvendo a definição de dados usando estruturas estáticas (registros e vetores) e algoritmos e sua implementação em uma linguagem de programação."],
-      [*Fases 3, 4 e 5:* Implementação em sintaxe Python de algoritmos de manejo agrícola automatizado sobre a grade estática do terreno.],
+      [*Fase 4 (Árvore):* Implementação em linguagem textual (Python) do padrão xadrez via paridade de coordenadas (`(x + y) % 2 == 0`) e controle de variáveis contínuas com `get_water()`.],
 
       [*EF07CO04*],
       ["(EF07CO04) Depurar a solução de um problema para detectar possíveis erros e garantir sua correção."],
-      [*Fases 3 e 5:* Depuração do efeito interruptor da função `till()` e substituição iterativa de abóboras mortas (`while not can_harvest():`).],
+      [*Fases 3 e 5:* Depuração ativa do efeito interruptor de `till()` e tratamento recursivo de abóboras mortas (`Dead_Pumpkin`) com laços condicionais `while not can_harvest():`.],
 
-      [*EF07CO05*\ *EF07CO06*],
+      [*EF07CO05*\
+*EF07CO06*],
       ["(EF07CO05) Identificar subproblemas comuns em problemas maiores e a possibilidade do reuso de soluções." / "(EF07CO06) Colaborar e cooperar na proposta e execução de soluções algorítmicas utilizando decomposição e reuso no processo de solução."],
-      [*Transversal (Fases 1 a 5):* Programação em pares (_Pair Programming_), modularização com funções reutilizáveis (`def`) e cooperação entre equipes.],
+      [*Transversal (Fases 1 a 5):* Dinâmica colaborativa de Programação em Pares (_Pair Programming_) e modularização de rotinas agrícolas em funções próprias reaproveitáveis (`def`).],
+
+      [*EF08CO05*],
+      ["(EF08CO05) Identificar problemas de diversas áreas e criar soluções, de forma individual e colaborativa, usando algoritmos sobre listas e recursão."],
+      [*Fases 4 e 5:* Criação colaborativa de soluções algorítmicas estruturadas para gestão de múltiplos canteiros e substituição iterativa de culturas perecíveis.],
+
+      [*EF09CO03*\
+*EF09CO04*],
+      ["(EF09CO03) Identificar problemas similares e a possibilidade do reuso de soluções, usando a técnica de generalização." / "(EF09CO04) Construir soluções de problemas usando a técnica de generalização, permitindo o reuso de soluções de problemas em outros contextos, aperfeiçoando e articulando saberes escolares."],
+      [*Fase 5 (Mega-Abóbora):* Generalização do algoritmo de plantio para matrizes de dimensão arbitrária $N times N$, transferindo a lógica para terrenos escaláveis.],
     )
   ],
 )
