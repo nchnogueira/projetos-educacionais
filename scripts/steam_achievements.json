@@ -1,0 +1,668 @@
+[
+  {
+    "api_name": "DO_A_FLIP",
+    "name": "Acrobat",
+    "desc": "Do a flip.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/ba019a6b894292689ccd08884707f55e93456f7a.jpg"
+  },
+  {
+    "api_name": "PET_THE_PIGGY",
+    "name": "Feels Good",
+    "desc": "Pet the piggy.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/f7e9a9065923679e475925056d201add36536360.jpg"
+  },
+  {
+    "api_name": "DO_1000_FLIPS",
+    "name": "Master Acrobat",
+    "desc": "Do 1000 flips.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/6babddb67248a4f0ddd85e664b575c233e33b3ac.jpg"
+  },
+  {
+    "api_name": "RUN_YOUR_FIRST_CODE",
+    "name": "Hello World",
+    "desc": "Run your first program.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/f0e3b577877b4065b358aad127ddc2158dfc2e6e.jpg"
+  },
+  {
+    "api_name": "CAUSE_A_RUNTIME_ERROR",
+    "name": "Error",
+    "desc": "Cause a runtime error.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/95efe48087c9ad24caf5e4747cb32e344d6d9ed4.jpg"
+  },
+  {
+    "api_name": "INFINITE_LOOP",
+    "name": "Infinite Loop",
+    "desc": "Create an infinite loop.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/bd89c9b9687bd79c370c14c25df0ed8c5d332472.jpg"
+  },
+  {
+    "api_name": "EQUIP_A_NEW_HAT",
+    "name": "Fashionable",
+    "desc": "Equip a new hat.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/fea35beceb140414c1f95413314563f09c55dd10.jpg"
+  },
+  {
+    "api_name": "PLANT_BUSH",
+    "name": "Bushes",
+    "desc": "Plant a bush.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/58c3904b9d2c3e0ba52fb7514a6decf75d1c126b.jpg"
+  },
+  {
+    "api_name": "PLANT_CARROTS",
+    "name": "Carrots",
+    "desc": "Plant carrots.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/e9e333d239e1707ee464dcd907b5b272f28bdb3b.jpg"
+  },
+  {
+    "api_name": "PLANT_TREE",
+    "name": "Trees",
+    "desc": "Plant a tree.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/565ed2fd926d2d436fc866a6e7be27128f1d3bbc.jpg"
+  },
+  {
+    "api_name": "PLANT_SUNFLOWER",
+    "name": "Sunflowers",
+    "desc": "Plant a sunflower",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/d025da86ce1b94bad83e1183f0bc4f71f2453ab9.jpg"
+  },
+  {
+    "api_name": "PLANT_CACTUS",
+    "name": "Cacti",
+    "desc": "Plant a cactus.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/deb4aa55d7dbde13b16103294a599917fe86f2f3.jpg"
+  },
+  {
+    "api_name": "SPAWN_MAZE",
+    "name": "Maze",
+    "desc": "Spawn a maze.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/7516d6392c4883f2ad17d4c27d282c8e6fc488a5.jpg"
+  },
+  {
+    "api_name": "EQUIP_DINO_HAT",
+    "name": "Dinosaurs",
+    "desc": "Equip the dinosaur hat.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/e0a670d8a6315427e338fe95fe5598e9642763aa.jpg"
+  },
+  {
+    "api_name": "PLANT_PUMPKIN",
+    "name": "Pumpkins",
+    "desc": "Plant a pumpkin.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/0e05a8d308f35f74ac73c8a7826e5753e28675c4.jpg"
+  },
+  {
+    "api_name": "UNLOCK_EVERYTHING",
+    "name": "What now?",
+    "desc": "Unlock everything.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/fec975c17e56b8ee03a1fb6ee5a787041d464da8.jpg"
+  },
+  {
+    "api_name": "USE_MULTIPLE_DRONES",
+    "name": "Megafarm",
+    "desc": "Use multiple drones.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/6eb7ab418814d7789ba05145cf82267f2bbb69eb.jpg"
+  },
+  {
+    "api_name": "SWARM",
+    "name": "Swarm",
+    "desc": "Use 32 drones at once.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/47b26031fd119d65de1ffbd5f21f4a2708b4c4be.jpg"
+  },
+  {
+    "api_name": "EXPAND",
+    "name": "It Grew",
+    "desc": "Expand the farm",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/33d242da308fee1c658996d901e20b2875e5083a.jpg"
+  },
+  {
+    "api_name": "BIG_FARM",
+    "name": "Big Farm",
+    "desc": "Reach the maximum farm size.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/6084927b6d1f00956a1ff19b847a5da4f1179446.jpg"
+  },
+  {
+    "api_name": "GIANT_PUMPKIN",
+    "name": "Giant Pumpkin",
+    "desc": "Harvest a 32x32 pumpkin.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/b45c5fe0776409be53bed043fc90486423554cf0.jpg"
+  },
+  {
+    "api_name": "FASHION_SHOW",
+    "name": "Fashion Show",
+    "desc": "Equip 5 different hats on 5 drones.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/98a74604f98d10314cb24323398dcd9b3863310e.jpg"
+  },
+  {
+    "api_name": "LONG_DINOSAUR",
+    "name": "Long Dinosaur",
+    "desc": "Have a dinosaur that fills the entire farm.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/8a1e8635622322f80d3a8425492d929463ee17c6.jpg"
+  },
+  {
+    "api_name": "SIZE_MATTERS",
+    "name": "Size Matters",
+    "desc": "Get a dinosaur to length 1000.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/7ed69b882c7b56dbda11831406cb0ce90d02cdd7.jpg"
+  },
+  {
+    "api_name": "TREASURE_HUNTER",
+    "name": "Treasure Hunter",
+    "desc": "Solve a maze that fills the whole farm.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/d457ed35b7edede9703e399350b19e3baf573ac2.jpg"
+  },
+  {
+    "api_name": "RECYCLING",
+    "name": "Recycling",
+    "desc": "Reuse the same maze 300 times.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/89bbd02b4f138dfeb4a9507cea279004ac701c9a.jpg"
+  },
+  {
+    "api_name": "COMPETITIVE_FARMING",
+    "name": "Competitive Farming",
+    "desc": "Get on a leaderboard.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/16e53ac77b9bc805bcba4d11108f2b8c761f8a50.jpg"
+  },
+  {
+    "api_name": "FULL_AUTOMATION",
+    "name": "Full Automation",
+    "desc": "Get on the full reset leaderboard.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/c48e292f65f0f8d28d148f8455c06e2eb9f2d739.jpg"
+  },
+  {
+    "api_name": "HAY_FARMER",
+    "name": "Hay Farmer",
+    "desc": "Farm 1000 hay.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/eda73be1f02fdf9f7da568a0dd71f20c72aced43.jpg"
+  },
+  {
+    "api_name": "WOOD_FARMER",
+    "name": "Wood Farmer",
+    "desc": "Farm 1000 wood.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/c6366bdf337b3e48e5b6a92d181479cfacffaa68.jpg"
+  },
+  {
+    "api_name": "CARROT_FARMER",
+    "name": "Carrot Farmer",
+    "desc": "Farm 1000 carrots.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/2d034bbc514e1b1a557f396410a66eb4984cd480.jpg"
+  },
+  {
+    "api_name": "POWER_FARMER",
+    "name": "Power Farmer",
+    "desc": "Farm 1000 power.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/166325635f7c9d5e227188e27fd5d30fff776ecc.jpg"
+  },
+  {
+    "api_name": "PUMPKIN_FARMER",
+    "name": "Pumpkin Farmer",
+    "desc": "Farm 1000 pumpkins.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/f89dc9da76ab38b2abb47a602928382bdf977a06.jpg"
+  },
+  {
+    "api_name": "GOLD_FARMER",
+    "name": "Gold Farmer",
+    "desc": "Farm 1000 gold.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/67c9f4174a9259fe9eaf069175eac567145e5aed.jpg"
+  },
+  {
+    "api_name": "CACTUS_FARMER",
+    "name": "Cactus Farmer",
+    "desc": "Farm 1000 cacti.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/088d4777b563575d5bc4a313e5ed87f67bf66fb5.jpg"
+  },
+  {
+    "api_name": "BONE_FARMER",
+    "name": "Bone Farmer",
+    "desc": "Farm 1000 bones.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/ae4c67a67953d427484ad205f869c94a94bed412.jpg"
+  },
+  {
+    "api_name": "BIG_HAY_FARMER",
+    "name": "Big Hay Farmer",
+    "desc": "Farm 1 billion hay.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/334182d7f22128f21a0adb64b25f8748d5624409.jpg"
+  },
+  {
+    "api_name": "BIG_WOOD_FARMER",
+    "name": "Big Wood Farmer",
+    "desc": "Farm 1 billion wood.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/91c15b4653d528d9641be7230b4e5651ab49f367.jpg"
+  },
+  {
+    "api_name": "BIG_CARROT_FARMER",
+    "name": "Big Carrot Farmer",
+    "desc": "Farm 1 billion carrots.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/170f6207ffe0e86dbf7b9207824244ee2ae9430d.jpg"
+  },
+  {
+    "api_name": "BIG_POWER_FARMER",
+    "name": "Big Power Farmer",
+    "desc": "Farm 100000 power.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/b5ffb27f04982953d953b100afd6216fa469e585.jpg"
+  },
+  {
+    "api_name": "BIG_PUMPKIN_FARMER",
+    "name": "Big Pumpkin Farmer",
+    "desc": "Farm 100 million pumpkins.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/d09c36c61f620586d4b51a1754af9c08e64049c4.jpg"
+  },
+  {
+    "api_name": "BIG_CACTUS_FARMER",
+    "name": "Big Cactus Farmer",
+    "desc": "Farm 100 million cacti.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/40539dceb4549e17d1146807f9026491315742b5.jpg"
+  },
+  {
+    "api_name": "BIG_GOLD_FARMER",
+    "name": "Big Gold Farmer",
+    "desc": "Farm 100 million gold.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/3027f7bc24549f09a17ef1e6e30373a86461c519.jpg"
+  },
+  {
+    "api_name": "BIG_BONE_FARMER",
+    "name": "Big Bone Farmer",
+    "desc": "Farm 100 million bones.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/ee3ef7821c5b6e03cc9fcf6f91f120fb006f3f96.jpg"
+  },
+  {
+    "api_name": "WRONG_ORDER",
+    "name": "Wrong Order",
+    "desc": "Sort a full field of cacti the wrong way round.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/aac90abb729144a091ac749d945608f5de43eddd.jpg"
+  },
+  {
+    "api_name": "MUD_FARM",
+    "name": "Mud Farm",
+    "desc": "Water the entire farm above water level 0.5.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/f95ae32584a3aaf1bd704064fd0a872bb7580e7b.jpg"
+  },
+  {
+    "api_name": "HEALER",
+    "name": "Healer",
+    "desc": "Cure an infected plant.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/b3020756f71e85211fe15e9e9cc9859c359252d2.jpg"
+  },
+  {
+    "api_name": "CIRCULAR_IMPORT",
+    "name": "Circular Import",
+    "desc": "Create an import cycle.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/bce8c53ccdc031a468fd55005b5f4f3e8976b8b6.jpg"
+  },
+  {
+    "api_name": "HIGHER_ORDER_PROGRAMMING",
+    "name": "Higher-Order Programming",
+    "desc": "Pass a function as an argument to a function.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/05318826fa354d34d5e2b8acb74472557ad87173.jpg"
+  },
+  {
+    "api_name": "STACK_OVERFLOW",
+    "name": "Stack Overflow",
+    "desc": "Cause a stack overflow.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/58c917392d9babd6a10cd7cb3308b036b92fec1b.jpg"
+  },
+  {
+    "api_name": "CHAOS",
+    "name": "Chaos",
+    "desc": "Have 20 code windows open.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/96254be550fda9782f2c2eecd54472662b8ca1a1.jpg"
+  },
+  {
+    "api_name": "DINO_MASTER",
+    "name": "Dino Master",
+    "desc": "Farm 1 million bones in 1 minute.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/479d5e44af58ac9323dc89fbdc0e0a1c96c86fa4.jpg"
+  },
+  {
+    "api_name": "MAZE_MASTER",
+    "name": "Maze Master",
+    "desc": "Farm 2 million gold in 1 minute.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/730df0a61f878565b18ba2b57a0a42636f93aab5.jpg"
+  },
+  {
+    "api_name": "HAY_MASTER",
+    "name": "Hay Master",
+    "desc": "Farm 200 million hay in 1 minute.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/005c2ce73e4835755eeb1fa54bb2ab1f9d60bab2.jpg"
+  },
+  {
+    "api_name": "CARROT_MASTER",
+    "name": "Carrot Master",
+    "desc": "Farm 200 million carrots in 1 minute.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/a1051d092654de22cccd24420b40f01d157bc772.jpg"
+  },
+  {
+    "api_name": "WOOD_MASTER",
+    "name": "Wood Master",
+    "desc": "Farm 1 billion wood in 1 minute.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/784e14ba47d3891f44cd24f1e7e7de223aaa108b.jpg"
+  },
+  {
+    "api_name": "SUNFLOWER_MASTER",
+    "name": "Sunflower Master",
+    "desc": "Farm 12000 power in 1 minute.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/d23915ba8049c630cbac423a2e78ae2f2cc521ab.jpg"
+  },
+  {
+    "api_name": "PUMPKIN_MASTER",
+    "name": "Pumpkin Master",
+    "desc": "Farm 20 million pumpkins in 1 minute.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/5c59a55d9ea969df6dd29c23da80cdfbe8730308.jpg"
+  },
+  {
+    "api_name": "CACTUS_MASTER",
+    "name": "Cactus Master",
+    "desc": "Farm 20 million cacti in 1 minute.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/610086bf64c87f4b6d1b79910ebdeca6da1f5aa2.jpg"
+  },
+  {
+    "api_name": "MINE_BLOCK",
+    "name": "Digging Down",
+    "desc": "Mine a block.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/0059aa79dceff3f64057027185b02a3f9b068a39.jpg"
+  },
+  {
+    "api_name": "BLOCK_MINER",
+    "name": "Miner",
+    "desc": "Mine 1,000 blocks.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/0e0ed62da21dbca7ab289661cb428184a15479b3.jpg"
+  },
+  {
+    "api_name": "BIG_BLOCK_MINER",
+    "name": "Big Miner",
+    "desc": "Mine 500,000 blocks.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/d7d35827aab4ecc392c2f07523103431bada9e0e.jpg"
+  },
+  {
+    "api_name": "BLOCK_MASTER",
+    "name": "Miner Master",
+    "desc": "Mine 1,000,000 blocks in 1 minute.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/cced4d179e774fcd2b0bcbaafa9391e208ff436d.jpg"
+  },
+  {
+    "api_name": "MINE_IRON",
+    "name": "Iron",
+    "desc": "Find an iron block.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/015095eb4f59dc1badc8f272a3cc7e3d0c511951.jpg"
+  },
+  {
+    "api_name": "IRON_MINER",
+    "name": "Iron Miner",
+    "desc": "Mine 1,000 iron.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/a75a9e06d85a4a5d234d1ee086e087b2f21e9254.jpg"
+  },
+  {
+    "api_name": "BIG_IRON_MINER",
+    "name": "Big Iron Miner",
+    "desc": "Mine 500,000 iron.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/cb7c5e795cd9f18ca836c86f8f84e05f8cda4f82.jpg"
+  },
+  {
+    "api_name": "MINE_COAL",
+    "name": "Coal",
+    "desc": "Find a coal block.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/f8a1b22af1e4dd4554ef2c216931bc4f0a54973f.jpg"
+  },
+  {
+    "api_name": "COAL_MINER",
+    "name": "Coal Miner",
+    "desc": "Mine 1,000 coal.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/a36da669765d5566a00b2849383f09a9c31e2110.jpg"
+  },
+  {
+    "api_name": "BIG_COAL_MINER",
+    "name": "Big Coal Miner",
+    "desc": "Mine 500,000 coal.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/e4ca6d7ec87721e6d71de580b4768db7d90a162a.jpg"
+  },
+  {
+    "api_name": "MINE_QUARTZ",
+    "name": "Quartz",
+    "desc": "Find a quartz block.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/08d137cb19be2718a8339536775aec18f068e764.jpg"
+  },
+  {
+    "api_name": "QUARTZ_MINER",
+    "name": "Quartz Miner",
+    "desc": "Mine 1,000 quartz.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/9e7e26121c840979caab346a09d09e2f58b1ba5f.jpg"
+  },
+  {
+    "api_name": "BIG_QUARTZ_MINER",
+    "name": "Big Quartz Miner",
+    "desc": "Mine 500,000 quartz.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/2ea8d27038c88e16467f5fb74e9bdb108f5e3afe.jpg"
+  },
+  {
+    "api_name": "RICE_TERRACE",
+    "name": "Rice Terrace",
+    "desc": "Plant rice over the entire farm surface.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/74ee3818325d3ee29523fab1c93ed58eeb80c51e.jpg"
+  },
+  {
+    "api_name": "RICE_FARMER",
+    "name": "Rice Farmer",
+    "desc": "Harvest 1,000 rice.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/cfced61748cf1ea2e5498146fdfcaffaa10176df.jpg"
+  },
+  {
+    "api_name": "BIG_RICE_FARMER",
+    "name": "Big Rice Farmer",
+    "desc": "Harvest 1,000,000 rice.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/b7f778bb75217219ecee8b72e23c32ad1dbce1c4.jpg"
+  },
+  {
+    "api_name": "PETRIFIED_PUMPKIN_MINER",
+    "name": "Pumpkin Paleontologist",
+    "desc": "Mine 1,000 petrified pumpkins.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/65063bb9e57ec6487a1ab5be8a86c8ffeb38919c.jpg"
+  },
+  {
+    "api_name": "BIG_PETRIFIED_PUMPKIN_MINER",
+    "name": "Professor Pumpkin Paleontologist",
+    "desc": "Mine 500,000 petrified pumpkins.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/04fad2152ede80fff015f777bc89376e6706856a.jpg"
+  },
+  {
+    "api_name": "PLANT_BAMBOO",
+    "name": "Bamboo",
+    "desc": "Plant bamboo.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/cab0ab9c2bbebe8857d01ec354782e0b501a4f1e.jpg"
+  },
+  {
+    "api_name": "BAMBOO_FARMER",
+    "name": "Bamboo Farmer",
+    "desc": "Harvest 1,000 bamboo.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/70c1a076f0f621464253ce90318e0f2adaa173fd.jpg"
+  },
+  {
+    "api_name": "BIG_BAMBOO_FARMER",
+    "name": "Big Bamboo Farmer",
+    "desc": "Harvest 1,000,000,000 bamboo.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/359f23fa903ef5c9d982cb0da35a2ddae8919c61.jpg"
+  },
+  {
+    "api_name": "BAMBOO_MASTER",
+    "name": "Bamboo Master",
+    "desc": "Mine 15,000,000 bamboo in one minute.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/65afd58ce4a6d9321252490b1beba923d4cfcad2.jpg"
+  },
+  {
+    "api_name": "MINE_MUSHROOM",
+    "name": "Mushroom",
+    "desc": "Find a mushroom.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/c42f1c3a93e4e479f8f7e66487f97c83ccd8a552.jpg"
+  },
+  {
+    "api_name": "MUSHROOM_MINER",
+    "name": "Mushroom Miner",
+    "desc": "Harvest 1,000 mushrooms.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/32821c5cde244df2ac4d116aec2d3732f44e4afc.jpg"
+  },
+  {
+    "api_name": "BIG_MUSHROOM_MINER",
+    "name": "Big Mushroom Miner",
+    "desc": "Harvest 500,000 mushrooms.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/78d4199d860c5e32632d453cb84e557ed85bf2c4.jpg"
+  },
+  {
+    "api_name": "MINE_DYNAMITE",
+    "name": "Dynamite",
+    "desc": "Find a dynamite layer.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/27b7779e619e1ae29b7172e7effd0082887eaa71.jpg"
+  },
+  {
+    "api_name": "DYNAMITE_MINER",
+    "name": "Dynamite Miner",
+    "desc": "Mine 1,000 dynamite.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/72683d7e387a25318ca2ef25602a062a07116b43.jpg"
+  },
+  {
+    "api_name": "BIG_DYNAMITE_MINER",
+    "name": "Big Dynamite Miner",
+    "desc": "Mine 50,000,000 dynamite.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/191b20466f6f5c03bb6e1f7ec4060aaf42208013.jpg"
+  },
+  {
+    "api_name": "PLACE_BLOCK",
+    "name": "Place",
+    "desc": "Place a block.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/e089846b15853ef10b44fdc49fea750dc966f60f.jpg"
+  },
+  {
+    "api_name": "BLOCK_PLACER",
+    "name": "Builder",
+    "desc": "Place 1,000 blocks.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/ab922071cc8bc1c6f91f862ddf9664ba3929dd1a.jpg"
+  },
+  {
+    "api_name": "BIG_BLOCK_PLACER",
+    "name": "Big Builder",
+    "desc": "Place 10,000 blocks.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/52c06e120e829ecbd38d96ae20ef5489bf82bb96.jpg"
+  },
+  {
+    "api_name": "COLOR_BLOCK_PLACER",
+    "name": "Picasso",
+    "desc": "Place 1,000 colored blocks.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/91c60c6b4021e4b0d340f3fad82f319c402bd563.jpg"
+  },
+  {
+    "api_name": "REACH_DEPTH",
+    "name": "Deep Mining",
+    "desc": "Reach a depth of -10,000 z.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/02df62448cb612e39c8419ef3023db199843ac0d.jpg"
+  },
+  {
+    "api_name": "REACH_ACCUMULATED_DEPTH",
+    "name": "Persistent Miner",
+    "desc": "Reach an accumulated depth of 1,000.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/49911a6d06aa4f9d4656a2155287bfa6481803ff.jpg"
+  },
+  {
+    "api_name": "BIG_REACH_ACCUMULATED_DEPTH",
+    "name": "Relentless Miner",
+    "desc": "Reach an accumulated depth of 100,000.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/84a4da00193ad628224d5e20f626cc749156bdf4.jpg"
+  },
+  {
+    "api_name": "REACH_HEIGHT",
+    "name": "Skyscraper",
+    "desc": "Place a block to reach the height of +150 z.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/811184a3faf04f559189e5cc16a4ae08550b539e.jpg"
+  },
+  {
+    "api_name": "TILL_ROCK",
+    "name": "Broken Hoe",
+    "desc": "Try to till rock.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/04e5a802eb30cee67f98acb31f6ec973527566bc.jpg"
+  },
+  {
+    "api_name": "PROSPECTING",
+    "name": "Prospector",
+    "desc": "Use prospecting 1,000 times.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/6efee594b16f5165275cbc289163c8bcfcb0a5db.jpg"
+  },
+  {
+    "api_name": "RESTORE_PYRAMID",
+    "name": "Pyramid",
+    "desc": "Find and restore a pyramid.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/6db6f4aa79132645c9c84600412e6d62646190dc.jpg"
+  },
+  {
+    "api_name": "PYRAMID_RESTORER",
+    "name": "Egyptologist",
+    "desc": "Find and restore 200 pyramids.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/c4ee1aac8bf367301e8c74b9ae393b6f240dd774.jpg"
+  },
+  {
+    "api_name": "RESTORE_MAX_PYRAMID",
+    "name": "Great Pyramid",
+    "desc": "Find and restore a pyramid with a 29x29 base.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/44e5a23601b09546a09f80c71c4ea22ec5d68213.jpg"
+  },
+  {
+    "api_name": "RESTORE_COLOR_PYRAMID",
+    "name": "Colorful Pyramid",
+    "desc": "Restore a pyramid using colored blocks.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/6ade43fcb917bfd2a50e420e0cfda864c8e7cde3.jpg"
+  },
+  {
+    "api_name": "FIND_TREASURE_MAP",
+    "name": "Treasure Map",
+    "desc": "Use a map to find the treasure.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/cc863c1cf3a2b74e2bae37d700326e4a20501cc1.jpg"
+  },
+  {
+    "api_name": "TREASURE_MAP_FINDER",
+    "name": "Big Treasure",
+    "desc": "Use 200 treasure maps to find the treasure.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/d4220d8fd7010c1750560c0cadf3cd411cff83a6.jpg"
+  },
+  {
+    "api_name": "TREASURE_OPTIMAL",
+    "name": "Treasure Map Master",
+    "desc": "Find the treasure without moving over the same block twice.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/b3bbb44ef21783c55f3328628b8c6ae10cc1271f.jpg"
+  },
+  {
+    "api_name": "PUSH_MUSHROOM_BLOCKED",
+    "name": "Not Muchroom",
+    "desc": "Try and fail to push a mushroom.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/5cbad635f78c9eb143e0d1731998f7bfb5fabce7.jpg"
+  },
+  {
+    "api_name": "MUSHROOM_STRATUM_OPTIMAL",
+    "name": "Matchmaker",
+    "desc": "Match up 95% of mushrooms in a stratum.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/4bdbc74e49fb034d3c15de2a38205594cd0544c2.jpg"
+  },
+  {
+    "api_name": "MUSHROOM_STARTUM_SKIP",
+    "name": "Long Distance Friendship",
+    "desc": "Match a mushroom with a same-colored mushroom from a lower mushroom stratum.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/20635c0347064fcef54980b303c7d4aa2983cb4f.jpg"
+  },
+  {
+    "api_name": "DYNAMITE_OPTIMAL",
+    "name": "Dynamite Disposal",
+    "desc": "Dig up all duds in a dynamite stratum.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/d42bd047be77d260260ee51c0b71581ccd12baa2.jpg"
+  },
+  {
+    "api_name": "DYNAMITE_MAX_OPTIMAL",
+    "name": "Dynamite Disposal Specialist",
+    "desc": "Dig up all duds in a dynamite stratum on a 32x32 farm at -600 z or lower.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/7d422d1818d2dd393a0b65e62c7d19870f814e1d.jpg"
+  },
+  {
+    "api_name": "EXPLOSIVE_DRILL",
+    "name": "Sprengmeister",
+    "desc": "Use the Explosive Drill.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/9a3cb33519b7596882a946e9308163deadad2177.jpg"
+  },
+  {
+    "api_name": "MINING_HELMET_UNSAFE",
+    "name": "Unsafe Code",
+    "desc": "Unequip the mining helmet and keep digging.",
+    "icon_url": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/2060160/bc5e60a9364ea3b7034bd25a53759566350df0c8.jpg"
+  }
+]

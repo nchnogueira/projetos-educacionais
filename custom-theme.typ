@@ -85,6 +85,135 @@
   )
 }
 
+// =====================================================================
+//  Componentes Visuais: Achievements da Steam e Selos de Adesivos
+// =====================================================================
+
+#let badge-steam(img-path, title: "", desc: "", api-name: "") = {
+  block(
+    width: 100%,
+    fill: rgb("#1a2b23"),
+    stroke: 1.2pt + rgb("#388e3c"),
+    radius: 6pt,
+    inset: (x: 10pt, y: 7pt),
+    breakable: false,
+    above: 0.6em,
+    below: 0.6em,
+    [
+      #grid(
+        columns: (42pt, 1fr),
+        column-gutter: 10pt,
+        align: (center + horizon, left + horizon),
+        box(
+          width: 40pt,
+          height: 40pt,
+          radius: 4pt,
+          clip: true,
+          stroke: 1pt + rgb("#81c784"),
+          image(img-path, width: 40pt, height: 40pt, fit: "cover")
+        ),
+        [
+          #grid(
+            columns: (1fr, auto),
+            align: (left + horizon, right + horizon),
+            text(font: ("Segoe UI", "Arial"), size: 10pt, weight: "bold", fill: rgb("#e8f5e9"))[#title],
+            box(
+              fill: rgb("#2e7d32"),
+              inset: (x: 5pt, y: 2pt),
+              radius: 3pt,
+              text(font: "IBM Plex Mono", size: 6.8pt, weight: "bold", fill: white)[STEAM ACHIEVEMENT]
+            )
+          )
+          #v(2pt)
+          #text(size: 8.4pt, fill: rgb("#c8e6c9"))[#desc]
+        ]
+      )
+    ]
+  )
+}
+
+#let espaco-adesivo(
+  titulo-conquista: "Selo de Conquista",
+  instrucao: "Cole aqui o seu adesivo correspondente!",
+  badge-img: "",
+  crop-img: "",
+  codigo-destaque: "",
+  cor-destaque: primary-green
+) = {
+  block(
+    width: 100%,
+    stroke: (thickness: 1.5pt, paint: cor-destaque.lighten(30%), dash: "dashed"),
+    fill: rgb("#f6faf8"),
+    radius: 10pt,
+    inset: (x: 14pt, y: 12pt),
+    breakable: false,
+    above: 0.8em,
+    below: 0.8em,
+    [
+      #grid(
+        columns: (68pt, 1fr),
+        column-gutter: 14pt,
+        align: (center + horizon, left + horizon),
+        
+        // Selo Circular Elegante com Diâmetro Generoso
+        box(
+          width: 64pt,
+          height: 64pt,
+          radius: 32pt,
+          fill: white,
+          stroke: (thickness: 1.8pt, paint: cor-destaque, dash: "dashed"),
+          clip: true,
+          align(center + horizon)[
+            #if crop-img != "" or badge-img != "" {
+              box(
+                width: 58pt,
+                height: 58pt,
+                radius: 29pt,
+                fill: cor-destaque.lighten(88%),
+                align(center + horizon)[
+                  #if crop-img != "" {
+                    image(crop-img, width: 34pt, height: 34pt, fit: "contain")
+                  } else {
+                    image(badge-img, width: 36pt, height: 36pt, fit: "cover")
+                  }
+                ]
+              )
+            } else {
+              align(center)[
+                #text(size: 7.2pt, fill: cor-destaque, weight: "bold")[COLE\ AQUI]
+              ]
+            }
+          ]
+        ),
+        
+        // Textos explicativos com destaque
+        [
+          #grid(
+            columns: (1fr, auto),
+            align: (left + horizon, right + horizon),
+            text(font: ("Segoe UI", "Arial"), size: 10.5pt, weight: "bold", fill: dark-green)[#titulo-conquista],
+            if codigo-destaque != "" {
+              box(
+                fill: cor-destaque.lighten(85%),
+                stroke: 0.8pt + cor-destaque.lighten(40%),
+                inset: (x: 6pt, y: 2pt),
+                radius: 4pt,
+                text(font: "IBM Plex Mono", size: 7.8pt, weight: "bold", fill: cor-destaque)[#codigo-destaque]
+              )
+            }
+          )
+          #v(3pt)
+          #text(size: 8.8pt, fill: luma(85))[#instrucao]
+          #v(2pt)
+          #text(font: "IBM Plex Mono", size: 7.2pt, fill: cor-destaque.lighten(20%), weight: "medium")[
+            [Área de Validação com Monitor • Selo Colecionável Circular Oficial]
+          ]
+        ]
+      )
+    ]
+  )
+}
+
 // Caixa padronizada para o Esquema do Tabuleiro com amplo espaço interno
 #let esquema-tabuleiro(titulo: "Esquema do Tabuleiro", objetivo: "", body) = {
   block(
