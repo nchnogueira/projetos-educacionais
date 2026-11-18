@@ -10,7 +10,7 @@
 
 Você acaba de assumir o controle de uma propriedade rural muito diferente. Nos jogos de fazenda tradicionais, você controla um personagem apertando botões na tela para caminhar até o canteiro, capinar a terra, jogar sementes e clicar para colher. Em *_The Farmer Was Replaced_* (_"O Fazendeiro Foi Substituído"_), o trabalhador humano saiu de cena: não existem botões de "andar para cima", "plantar" ou "colher" na tela. O único operador do campo é um *drone agrícola autônomo*, e a única maneira de comandá-lo é escrevendo instruções em uma linguagem de programação baseada em *Python*.
 
-Nesta oficina do *Centro Educacional Rico Talento (CERT)*, nossa regra de ouro é simples: *não estamos em uma competição*. Ninguém precisa saber programar antes de começar. Vocês trabalharão em duplas no formato de *Programação em Pares (_Pair Programming_)*, alternando a cada conquista dois papéis fundamentais:
+Nesta oficina colaborativa de programação, nossa regra de ouro é simples: *não estamos em uma competição*. Ninguém precisa saber programar antes de começar. Vocês trabalharão em duplas no formato de *Programação em Pares (_Pair Programming_)*, alternando a cada conquista dois papéis fundamentais:
 - *O Piloto:* é quem está com o celular na mão digitando as linhas de código no editor do jogo e testando a execução.
 - *O Navegador:* é quem lê este Caderno de Conquistas, observa o comportamento do drone no tabuleiro, consulta as tabelas de comandos e ajuda a planejar a lógica antes de digitar.
 
@@ -84,37 +84,55 @@ Assim como o português tem regras de pontuação para que uma frase faça senti
     columns: (1fr, auto, 1fr, auto, 1.15fr, auto, 1.15fr, auto, 1.15fr),
     column-gutter: 5pt,
     align: center + horizon,
-    box(fill: rgb("#dcf3e5"), stroke: 1.1pt + primary-green, radius: 5pt, inset: 7pt, width: 100%)[
+    box(fill: rgb("#dcf3e5"), stroke: 1.1pt + primary-green, radius: 5pt, inset: 6pt, width: 100%)[
+      #image("images/game_assets/hay.png", width: 26pt, height: 26pt, fit: "contain")
+      #v(2pt)
       #text(font: "IBM Plex Mono", size: 8.5pt, weight: "bold", fill: dark-green)[1. Grass]\
-      #v(2pt)
-      #text(size: 8pt)[Grátis no gramado\ Gera *Feno (`Hay`)*]
+      #v(1pt)
+      #text(size: 7.5pt)[Grátis no solo\ Gera *Feno*]
     ],
     text(font: "IBM Plex Mono", size: 11pt, weight: "bold", fill: primary-green)[->],
-    box(fill: rgb("#b7e4c7"), stroke: 1.1pt + primary-green, radius: 5pt, inset: 7pt, width: 100%)[
+    box(fill: rgb("#b7e4c7"), stroke: 1.1pt + primary-green, radius: 5pt, inset: 6pt, width: 100%)[
+      #image("images/game_assets/wood.png", width: 26pt, height: 26pt, fit: "contain")
+      #v(2pt)
       #text(font: "IBM Plex Mono", size: 8.5pt, weight: "bold", fill: dark-green)[2. Bush]\
-      #v(2pt)
-      #text(size: 8pt)[Exige `plant()`\ Gera *Madeira*]
+      #v(1pt)
+      #text(size: 7.5pt)[Exige `plant()`\ Gera *Madeira*]
     ],
     text(font: "IBM Plex Mono", size: 11pt, weight: "bold", fill: primary-green)[->],
-    box(fill: rgb("#fde8d7"), stroke: 1.1pt + rgb("#d96b27"), radius: 5pt, inset: 7pt, width: 100%)[
+    box(fill: rgb("#fde8d7"), stroke: 1.1pt + rgb("#d96b27"), radius: 5pt, inset: 6pt, width: 100%)[
+      #image("images/game_assets/carrots.png", width: 26pt, height: 26pt, fit: "contain")
+      #v(2pt)
       #text(font: "IBM Plex Mono", size: 8.5pt, weight: "bold", fill: rgb("#7c2d12"))[3. Carrot]\
-      #v(2pt)
-      #text(size: 8pt)[Solo arado (`till()`)\ Custa *Feno + Madeira*]
+      #v(1pt)
+      #text(size: 7.5pt)[Solo `till()`\ Custa *Feno+Mad.*]
     ],
     text(font: "IBM Plex Mono", size: 11pt, weight: "bold", fill: primary-green)[->],
-    box(fill: rgb("#d8f3dc"), stroke: 1.1pt + primary-green, radius: 5pt, inset: 7pt, width: 100%)[
-      #text(font: "IBM Plex Mono", size: 8.5pt, weight: "bold", fill: dark-green)[4. Tree + Water]\
+    box(fill: rgb("#d8f3dc"), stroke: 1.1pt + primary-green, radius: 5pt, inset: 6pt, width: 100%)[
+      #image("images/game_assets/trees.png", width: 26pt, height: 26pt, fit: "contain")
       #v(2pt)
-      #text(size: 8pt)[Padrão Xadrez `% 2`\ Regar `< 0.5` (5x)]
+      #text(font: "IBM Plex Mono", size: 8.5pt, weight: "bold", fill: dark-green)[4. Tree]\
+      #v(1pt)
+      #text(size: 7.5pt)[Xadrez `% 2`\ Rega `Water`]
     ],
     text(font: "IBM Plex Mono", size: 11pt, weight: "bold", fill: primary-green)[->],
-    box(fill: rgb("#fff3cd"), stroke: 1.1pt + rgb("#d97706"), radius: 5pt, inset: 7pt, width: 100%)[
+    box(fill: rgb("#fff3cd"), stroke: 1.1pt + rgb("#d97706"), radius: 5pt, inset: 6pt, width: 100%)[
+      #image("images/game_assets/pumpkins.png", width: 26pt, height: 26pt, fit: "contain")
+      #v(2pt)
       #text(font: "IBM Plex Mono", size: 8.5pt, weight: "bold", fill: rgb("#78350f"))[5. Pumpkin]\
-      #v(2pt)
-      #text(size: 8pt)[Custa *Cenouras*\ Fusão $N times N$ ($n^3$)]
+      #v(1pt)
+      #text(size: 7.5pt)[Custa *Cenouras*\ Mega-Abóbora $N^3$]
     ]
   )
 ]
+
+#v(4pt)
+#grid(
+  columns: (1fr, 1fr),
+  column-gutter: 10pt,
+  badge-steam("images/steam_badges/run_your_first_code.jpg", title: "Hello World", desc: "Execute seu primeiro programa e veja o drone atuar no tabuleiro.", api-name: "RUN_YOUR_FIRST_CODE"),
+  badge-steam("images/steam_badges/cause_a_runtime_error.jpg", title: "Error", desc: "Enfrente o primeiro Runtime Error e aprenda a depurar o código.", api-name: "CAUSE_A_RUNTIME_ERROR")
+)
 
 ```python
 # Teste rápido de aquecimento no seu editor (digite e aperte Play!):
@@ -219,6 +237,16 @@ if can_harvest():
   "Entendemos que o if dentro do while True: exige um primeiro Tab, e o harvest() dentro do if exige dois Tabs.",
   "Nosso drone está colhendo sozinho esperando a grama amadurecer e já juntamos 30+ Fenos para expandir o mapa!"
 ))
+
+#badge-steam("images/steam_badges/infinite_loop.jpg", title: "Infinite Loop", desc: "Crie seu primeiro ciclo contínuo com while True: sem paradas manuais.", api-name: "INFINITE_LOOP")
+
+#espaco-adesivo(
+  titulo-conquista: "Selo: Eu dominei loops while!",
+  instrucao: "Valide a automação perpétua com o monitor e cole aqui o seu adesivo circular oficial!",
+  crop-img: "images/game_assets/grass.png",
+  codigo-destaque: "while True",
+  cor-destaque: rgb("#166944")
+)
 
 #pagebreak()
 
@@ -343,53 +371,68 @@ else:
     plant(Entities.Bush)
 ```
 
-#esquema-tabuleiro(
-  titulo: "Objetivo Final da Conquista 02: Tabuleiro 3×3 Varrendo Colunas e Produzindo Feno + Madeira",
-  objetivo: "Coluna 0 = Grass (Feno) | Colunas 1 e 2 = Bush (Madeira)",
-)[
-  #set par(justify: false)
-  #grid(
-    columns: (auto, 1fr),
-    column-gutter: 20pt,
-    align: (center + horizon, left + horizon),
-    grid(
-      columns: (62pt, 62pt, 62pt),
-      rows: (36pt, 36pt, 36pt),
-      gutter: 4pt,
-      ..for y in (2, 1, 0) {
-        for x in (0, 1, 2) {
-          let is-grass = (x == 0)
-          (box(
-            width: 100%, height: 100%,
-            fill: if is-grass { rgb("#dcf3e5") } else { rgb("#95d5b2") },
-            stroke: 1.3pt + if is-grass { primary-green } else { dark-green },
-            radius: 4pt,
-            align(center + horizon)[
-              #text(font: "IBM Plex Mono", size: 8pt, weight: "bold", fill: dark-green)[
-                (#x,#y) ↑\
-                #if is-grass [Grass] else [Bush]
+#grid(
+  columns: (1.15fr, 1fr),
+  column-gutter: 16pt,
+  align: (left + horizon, center + horizon),
+  [
+    *Sua Missão na Conquista 02:*
+    1. Percorra as 3 colunas e linhas do grid $3 times 3$ usando o laço `for i in range(get_world_size()):` com `move(North)` e `move(East)`.
+    2. Use `if get_pos_x() == 0:` para deixar a coluna 0 produzindo Grama (Feno) e `else:` para plantar `Entities.Bush` (Madeira) nas outras duas.
+    3. Mantenha a checagem `if can_harvest():` antes de colher para nunca cortar brotos antes da hora!
+  ],
+  esquema-tabuleiro(
+    titulo: "Objetivo Final: Tabuleiro 3×3",
+    objetivo: "Coluna 0 = Grass | Colunas 1 e 2 = Bush",
+  )[
+    #set par(justify: false)
+    #align(center)[
+      #grid(
+        columns: (52pt, 52pt, 52pt),
+        rows: (28pt, 28pt, 28pt),
+        gutter: 3pt,
+        ..for y in (2, 1, 0) {
+          for x in (0, 1, 2) {
+            let is-grass = (x == 0)
+            (box(
+              width: 100%, height: 100%,
+              fill: if is-grass { rgb("#dcf3e5") } else { rgb("#95d5b2") },
+              stroke: 1.2pt + if is-grass { primary-green } else { dark-green },
+              radius: 3.5pt,
+              align(center + horizon)[
+                #text(font: "IBM Plex Mono", size: 7.2pt, weight: "bold", fill: dark-green)[
+                  (#x,#y) ↑\
+                  #if is-grass [Grass] else [Bush]
+                ]
               ]
-            ]
-          ),)
+            ),)
+          }
         }
-      }
-    ),
-    block[
-      #text(size: 9.2pt)[
-        *Como o Drone Navega na Matriz $3 times 3$:*\
-        - *Dentro do `for`:* O drone cuida do bloco atual e sobe com `move(North)` 3 vezes seguidas (completando a coluna e voltando para a linha `y = 0`).\
-        - *Fora do `for` (mas dentro do `while True:`):* O drone executa um único `move(East)` (`-->`) para entrar na próxima coluna!\
-        - *Resultado:* A coluna `x = 0` abastece seu Feno e as colunas `x = 1, 2` abastecem sua Madeira!
-      ]
+      )
     ]
-  )
-]
+  ]
+)
 
 #checkpoint-dupla((
   "Passamos pela tira 1×3 com move(North), plantamos Bush e juntamos Madeira para abrir o grid 3×3.",
   "Nosso drone agora percorre todas as 9 casas do 3×3 usando for i in range(get_world_size()): com move(North) e move(East).",
   "Usamos if / else com get_pos_x() para produzir Feno e Madeira ao mesmo tempo sem zerar nenhum estoque!"
 ))
+
+#grid(
+  columns: (1fr, 1fr),
+  column-gutter: 10pt,
+  badge-steam("images/steam_badges/plant_bush.jpg", title: "Bushes", desc: "Plante seu primeiro arbusto para produzir madeira.", api-name: "PLANT_BUSH"),
+  badge-steam("images/steam_badges/expand.jpg", title: "It Grew", desc: "Expanda a fazenda além do bloco 1x1 inicial.", api-name: "EXPAND")
+)
+
+#espaco-adesivo(
+  titulo-conquista: "Selo: Eu dominei a decisão com if/else!",
+  instrucao: "Valide a colheita mista no grid com o monitor e cole aqui o seu selo circular oficial!",
+  crop-img: "images/game_assets/wood.png",
+  codigo-destaque: "can_harvest()",
+  cor-destaque: rgb("#2b8a5c")
+)
 
 #pagebreak()
 
@@ -569,6 +612,21 @@ else:
   "Nossa fazenda produz Feno, Madeira e Cenouras simultaneamente para destravar as Árvores e a Água!"
 ))
 
+#grid(
+  columns: (1fr, 1fr),
+  column-gutter: 10pt,
+  badge-steam("images/steam_badges/plant_carrots.jpg", title: "Carrots", desc: "Plante cenouras em canteiros devidamente arados.", api-name: "PLANT_CARROTS"),
+  badge-steam("images/steam_badges/carrot_farmer.jpg", title: "Carrot Farmer", desc: "Produza cenouras em escala industrial na fazenda.", api-name: "CARROT_FARMER")
+)
+
+#espaco-adesivo(
+  titulo-conquista: "Selo: Arador de Canteiros & Grid!",
+  instrucao: "Valide o preparo de solo estável e a colheita de cenouras para colar seu selo circular!",
+  crop-img: "images/game_assets/carrots.png",
+  codigo-destaque: "till()",
+  cor-destaque: rgb("#b35a1f")
+)
+
 #pagebreak()
 
 // =====================================================================
@@ -733,6 +791,21 @@ def cuidar_do_bloco():
   "Montamos o padrão xadrez usando % 2 sobre get_pos_x() e get_pos_y() sem nenhuma árvore colada na outra.",
   "Incluímos a verificação if get_water() < 0.5: com use_item(Items.Water) dentro da nossa função def!"
 ))
+
+#grid(
+  columns: (1fr, 1fr),
+  column-gutter: 10pt,
+  badge-steam("images/steam_badges/plant_tree.jpg", title: "Trees", desc: "Cultive árvores intercaladas evitando a penalidade de vizinhança.", api-name: "PLANT_TREE"),
+  badge-steam("images/steam_badges/wood_farmer.jpg", title: "Wood Farmer", desc: "Produza madeira em larga escala com silvicultura em xadrez.", api-name: "WOOD_FARMER")
+)
+
+#espaco-adesivo(
+  titulo-conquista: "Selo: Estrategista do Xadrez Florestal & Água!",
+  instrucao: "Valide o xadrez sem vizinhança e a irrigação inteligente para colar seu selo circular!",
+  crop-img: "images/game_assets/trees.png",
+  codigo-destaque: "% 2 == 0",
+  cor-destaque: rgb("#155d36")
+)
 
 #pagebreak()
 
@@ -908,6 +981,21 @@ Em vez de fazer tudo em uma única passada, estruture o seu `while True:` (ou cr
   "Conseguimos fundir e colher nossa primeira Mega-Abóbora N×N gigante! Parabéns, engenheiros!"
 ))
 
+#grid(
+  columns: (1fr, 1fr),
+  column-gutter: 10pt,
+  badge-steam("images/steam_badges/plant_pumpkin.jpg", title: "Pumpkins", desc: "Plante abóboras e encare o desafio da germinação coletiva.", api-name: "PLANT_PUMPKIN"),
+  badge-steam("images/steam_badges/pumpkin_farmer.jpg", title: "Pumpkin Farmer", desc: "Funda um grid completo na mítica Mega-Abóbora dourada.", api-name: "PUMPKIN_FARMER")
+)
+
+#espaco-adesivo(
+  titulo-conquista: "Selo: Criador de Mega-Abóboras & Funções!",
+  instrucao: "Valide a fusão completa NxN da Mega-Abóbora com o monitor para colar o seu selo supremo!",
+  crop-img: "images/game_assets/pumpkins.png",
+  codigo-destaque: "def",
+  cor-destaque: rgb("#e65100")
+)
+
 #pagebreak()
 
 // =====================================================================
@@ -944,14 +1032,14 @@ Use as tabelas abaixo para conferir rapidamente a grafia exata (letras maiúscul
 #figure(
   caption: [Resumo das 5 Culturas da Oficina, Catálogo `Entities.`, Exigência de Solo, Custo e Regra Especial.],
   table(
-    columns: (1.25fr, 1.05fr, 1.05fr, 1.1fr, 2.05fr),
-    align: (left + horizon, left + horizon, left + horizon, left + horizon, left + horizon),
-    [Constante `Entities.`], [Item Gerado], [Solo Exigido], [Custo p/ Plantar], [Regra Especial na Oficina],
-    [`Entities.Grass`], [`Items.Hay`], [`Grassland`], [Grátis], [Nasce sozinha sem precisar chamar `plant()`.],
-    [`Entities.Bush`], [`Items.Wood`], [`Grassland` ou `Soil`], [Grátis], [Exige chamar `plant(Entities.Bush)` após colher.],
-    [`Entities.Carrot`], [`Items.Carrot`], [`Grounds.Soil`], [`Hay` + `Wood`], [Exige arar antes com `till()` (cuidar do efeito interruptor).],
-    [`Entities.Tree`], [`Items.Wood` (5x)], [`Grassland` ou `Soil`], [Grátis (usa `Water`)], [Penalidade se tiver árvore colada: usar xadrez (`% 2`) e regar (`< 0.5`).],
-    [`Entities.Pumpkin`], [`Items.Pumpkin`], [`Grounds.Soil`], [`Items.Carrot`], [Quadrado $N times N$ funde ($n^3$ ou $6n^2$); 20% viram `Dead_Pumpkin`.]
+    columns: (auto, 1.25fr, 1.05fr, 1.05fr, 1.1fr, 2fr),
+    align: (center + horizon, left + horizon, left + horizon, left + horizon, left + horizon, left + horizon),
+    [Sprite], [Constante `Entities.`], [Item Gerado], [Solo Exigido], [Custo p/ Plantar], [Regra Especial na Oficina],
+    image("images/game_assets/hay.png", width: 16pt, height: 16pt, fit: "contain"), [`Entities.Grass`], [`Items.Hay`], [`Grassland`], [Grátis], [Nasce sozinha sem precisar chamar `plant()`.],
+    image("images/game_assets/wood.png", width: 16pt, height: 16pt, fit: "contain"), [`Entities.Bush`], [`Items.Wood`], [`Grassland` ou `Soil`], [Grátis], [Exige chamar `plant(Entities.Bush)` após colher.],
+    image("images/game_assets/carrots.png", width: 16pt, height: 16pt, fit: "contain"), [`Entities.Carrot`], [`Items.Carrot`], [`Grounds.Soil`], [`Hay` + `Wood`], [Exige arar antes com `till()` (cuidar do efeito interruptor).],
+    image("images/game_assets/trees.png", width: 16pt, height: 16pt, fit: "contain"), [`Entities.Tree`], [`Items.Wood` (5x)], [`Grassland` ou `Soil`], [Grátis (usa `Water`)], [Penalidade se tiver árvore colada: usar xadrez (`% 2`) e regar (`< 0.5`).],
+    image("images/game_assets/pumpkins.png", width: 16pt, height: 16pt, fit: "contain"), [`Entities.Pumpkin`], [`Items.Pumpkin`], [`Grounds.Soil`], [`Items.Carrot`], [Quadrado $N times N$ funde ($n^3$ ou $6n^2$); 20% viram `Dead_Pumpkin`.]
   )
 )
 

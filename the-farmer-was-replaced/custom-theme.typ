@@ -1,5 +1,5 @@
 // =====================================================================
-//  Tema Visual Typst — The Farmer Was Replaced (Guia do Aluno / CERT)
+//  Tema Visual Typst — The Farmer Was Replaced (Guia do Aluno)
 //  Versão Eco-Print de Alta Legibilidade (Capa Light, Sem Contracapa,
 //  Header em Degradê Verde Intenso e Amplo Respiro Tipográfico)
 // =====================================================================
@@ -377,7 +377,7 @@
         set text(font: ("Segoe UI", "Arial"), size: 8.5pt, fill: luma(95))
         grid(
           columns: (1fr, auto),
-          align(left)[#emph[The Farmer Was Replaced • Oficina Colaborativa de Programação (CERT)]],
+          align(left)[#emph[The Farmer Was Replaced • Oficina Colaborativa de Programação]],
           align(right)[#emph[Prof. Nícolas Chenquel Nogueira]]
         )
         v(-5pt)
@@ -392,7 +392,7 @@
         v(3pt)
         grid(
           columns: (1fr, auto),
-          align(left)[#text(size: 8.2pt, fill: luma(105))[Centro Educacional Rico Talento • Ciências da Natureza]],
+          align(left)[#text(size: 8.2pt, fill: luma(105))[Portfólio Docente • Ciências da Natureza e Pensamento Computacional]],
           align(right)[#strong[#pg]]
         )
       }
@@ -505,17 +505,11 @@
         stroke: 1.8pt + rgb("#218355"),
         radius: 8pt,
         inset: (x: 18pt, y: 10pt),
-        grid(
-          columns: (auto, 1fr),
-          column-gutter: 16pt,
-          align: (center + horizon, left + horizon),
-          image("images/logo_cert.png", height: 1.75cm),
-          [
-            #text(font: ("Segoe UI", "Arial"), size: 12pt, weight: "bold", fill: dark-green)[CENTRO EDUCACIONAL RICO TALENTO (CERT)]
-            #v(2pt)
-            #text(font: ("Segoe UI", "Arial"), size: 9.5pt, fill: rgb("#1b4332"))[Oficina de Fim de Ano • Pensamento Computacional e Ciências da Natureza • Novembro de 2026]
-          ]
-        )
+        align(center)[
+          #text(font: ("Segoe UI", "Arial"), size: 11.5pt, weight: "bold", fill: dark-green)[PORTFÓLIO DOCENTE • CIÊNCIAS DA NATUREZA]
+          #v(2pt)
+          #text(font: ("Segoe UI", "Arial"), size: 9.5pt, fill: rgb("#1b4332"))[Oficina Colaborativa de Programação • Pensamento Computacional no Ensino Fundamental]
+        ]
       )
     )
   ]

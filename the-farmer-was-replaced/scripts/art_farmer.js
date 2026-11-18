@@ -1,5 +1,5 @@
 // =====================================================================
-//  Motor de arte procedural 16-bit — The Farmer Was Replaced (CERT)
+//  Motor de arte procedural 16-bit — The Farmer Was Replaced
 //  Versão Eco-Print (Fundo Claro / Baixo Consumo de Tinta)
 // =====================================================================
 
@@ -586,7 +586,7 @@ function drawCover(canvas, seed = 2026) {
   ctx.fillText('Ciências da Natureza  •  Ensino Fundamental', W / 2, titleBox.y + 1155);
   ctx.textAlign = 'left';
 
-  // Faixa inferior leve para o logotipo da escola (CERT)
+  // Faixa inferior leve para o rodape da capa
   const lg = ctx.createLinearGradient(0, logoBand.y - 80, 0, H);
   lg.addColorStop(0, 'rgba(232, 244, 237, 0)');
   lg.addColorStop(0.35, 'rgba(232, 244, 237, 0.85)');

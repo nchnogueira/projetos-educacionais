@@ -1,10 +1,10 @@
 // =====================================================================
 //  FOLHA DE ADESIVOS COLECIONÁVEIS — THE FARMER WAS REPLACED
-//  Centro Educacional Rico Talento (CERT) — Oficina de Fim de Ano
+//  Portfólio Docente — Oficina Colaborativa de Programação
 //  Formato A4 para impressão em Papel Adesivo Fotográfico Dupla-Face / Vinil
 // =====================================================================
 
-#set document(title: "Folha de Adesivos - Conquistas de Programação", author: "Centro Educacional Rico Talento")
+#set document(title: "Folha de Adesivos - Conquistas de Programação", author: "Nícolas Chenquel Nogueira")
 
 #set page(
   paper: "a4",
@@ -73,14 +73,13 @@
 
 // ================= CABEÇALHO DA FOLHA =================
 #grid(
-  columns: (auto, 1fr, auto),
+  columns: (1fr, auto),
   column-gutter: 12pt,
   align: horizon,
-  image("images/logo_cert.png", height: 1.25cm),
   [
     #text(font: ("Segoe UI", "Arial"), size: 12pt, weight: "bold", fill: dark-green)[CARTELA DE ADESIVOS — CONQUISTAS OFICIAIS]
     #v(1pt)
-    #text(size: 8.5pt, fill: rgb("#2d6a4f"))[Oficina de Fim de Ano • _The Farmer Was Replaced_ • Centro Educacional Rico Talento (CERT)]
+    #text(size: 8.5pt, fill: rgb("#2d6a4f"))[Oficina Colaborativa de Programação • _The Farmer Was Replaced_ • Portfólio Docente]
   ],
   box(
     fill: light-green,

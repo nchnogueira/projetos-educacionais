@@ -5,7 +5,7 @@
 
 Este repositório reúne propostas de projetos educacionais, sequências didáticas, cadernos de atividades, gabaritos docentes, materiais gráficos e fundamentações teórico-normativas (alinhadas à BNCC e ao Complemento de Computação) desenvolvidos para a Educação Básica.
 
-Cada projeto é empacotado em uma subpasta própria e autocontida, permitindo versionamento independente de textos-fonte (Typst/Markdown), ativos visuais, referências bibliográficas primárias, scripts auxiliares e PDFs prontos para uso ou impressão.
+Cada projeto é empacotado em uma subpasta própria e autocontida, permitindo versionamento independente de textos-fonte (Typst/Markdown), ativos visuais, scripts auxiliares e PDFs prontos para uso ou impressão.
 
 ---
 
@@ -14,7 +14,7 @@ Cada projeto é empacotado em uma subpasta própria e autocontida, permitindo ve
 | Projeto | Público-Alvo | Eixos / Áreas | Principais Entregáveis | Pasta |
 | :--- | :--- | :--- | :--- | :--- |
 | **Oficina Colaborativa de Programação com *The Farmer Was Replaced*** | Ensino Fundamental (Anos Finais) | Pensamento Computacional, Programação em Python, Ciências da Natureza (BNCC e CNE/CEB nº 1/2022) | Proposta Pedagógica (ABNT), Caderno de Conquistas do Aluno, Gabarito do Professor, Folha de Adesivos, Auditoria Bibliográfica | [`the-farmer-was-replaced/`](the-farmer-was-replaced/) |
-| **Interclasse Multissetorial (Modelo Titular–Reserva)** | Ensino Fundamental (Anos Finais) | Ciências da Natureza, Educação Física, Língua Portuguesa, Matemática e Arte (BNCC) | Proposta Pedagógica (ABNT) e Referências Bibliográficas Primárias | [`interclasse-multissetorial/`](interclasse-multissetorial/) |
+| **Interclasse Multissetorial (Modelo Titular–Reserva)** | Ensino Fundamental (Anos Finais) | Ciências da Natureza, Educação Física, Língua Portuguesa, Matemática e Arte (BNCC) | Proposta Pedagógica (ABNT) | [`interclasse-multissetorial/`](interclasse-multissetorial/) |
 
 ---
 
@@ -26,21 +26,19 @@ Cada projeto é empacotado em uma subpasta própria e autocontida, permitindo ve
 ├── .gitattributes                     # Normalização de fim de linha
 ├── .gitignore                         # Arquivos temporários ignorados
 ├── interclasse-multissetorial/        # Projeto 2: Interclasse multissetorial (Titular–Reserva)
+│   ├── README.md                      # Documentação específica do projeto
 │   ├── proposta_interclasse_portfolio.typ
-│   ├── proposta_interclasse_portfolio.pdf
-│   └── *.pdf                          # Fontes bibliográficas e artigos de referência
+│   └── proposta_interclasse_portfolio.pdf
 └── the-farmer-was-replaced/           # Projeto 1: Oficina de programação com drone agrícola
     ├── README.md                      # Documentação específica e guia de compilação do projeto
     ├── proposta_pedagogica_portfolio.pdf
-    ├── proposta_coordenacao_abnt.pdf
-    ├── guia_conquistas_aluno_v2.pdf
+    ├── guia_conquistas_aluno.pdf
     ├── gabarito_codigos_professor.pdf
     ├── folha_adesivos_conquistas.pdf
     ├── rastreamento_evidencias_bibliograficas.md
-    ├── referencias/                   # Fontes primárias em PDF usadas na fundamentação
     ├── images/                        # Ilustrações, capturas, badges e artes 16-bit
     ├── fonts/                         # Fontes tipográficas locais para compilação
-    └── scripts/                       # Scripts de geração de ativos e extração
+    └── scripts/                       # Scripts de geração de ativos
 ```
 
 ---
@@ -55,7 +53,6 @@ nome-do-novo-projeto/
 ├── proposta_*.typ / .pdf      # Proposta pedagógica ou plano de ensino
 ├── material_aluno_*.typ / .pdf# Guia, roteiro ou caderno do estudante
 ├── gabarito_*.typ / .pdf      # Material de apoio e gabarito docente (quando aplicável)
-├── referencias/               # Documentos e artigos primários citados
 ├── images/                    # Figuras, diagramas e ativos visuais do projeto
 ├── fonts/                     # Fontes necessárias para reprodutibilidade
 └── scripts/                   # Scripts de automação, gráficos ou simulações
@@ -70,7 +67,7 @@ Ao adicionar uma nova pasta:
 
 ## Compilação dos Documentos (Typst)
 
-Os documentos diagramados deste portfólio são escritos em [Typst](https://typst.app/). Para recompilar qualquer arquivo `.typ` de um projeto, entre na subpasta correspondente e informe a pasta local de fontes:
+Os documentos diagramados deste portfólio são escritos em [Typst](https://typst.app/). Para recompilar qualquer arquivo `.typ` de um projeto, entre na subpasta correspondente e informe a pasta local de fontes quando aplicável:
 
 ```powershell
 cd the-farmer-was-replaced

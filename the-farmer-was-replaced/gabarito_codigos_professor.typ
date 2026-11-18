@@ -2,7 +2,7 @@
 //  CADERNO GABARITO DO PROFESSOR E MONITORES — THE FARMER WAS REPLACED
 //  Versões Progressivas de Código por Problema Proposto no Jogo
 //  Estética idêntica ao Caderno do Aluno (custom-theme.typ)
-//  Centro Educacional Rico Talento (CERT) • Portfólio Docente
+//  Portfólio Docente • Prof. Nícolas Chenquel Nogueira
 // =====================================================================
 
 #import "custom-theme.typ": *
@@ -30,7 +30,7 @@
         set text(font: ("Segoe UI", "Arial"), size: 8.5pt, fill: luma(95))
         grid(
           columns: (1fr, auto),
-          align(left)[#emph[The Farmer Was Replaced • Caderno Gabarito e Versões de Código (CERT)]],
+          align(left)[#emph[The Farmer Was Replaced • Caderno Gabarito e Versões de Código]],
           align(right)[#emph[Prof. Nícolas Chenquel Nogueira]]
         )
         v(-5pt)
@@ -171,19 +171,13 @@
         stroke: 1.8pt + rgb("#218355"),
         radius: 8pt,
         inset: (x: 18pt, y: 10pt),
-        grid(
-          columns: (auto, 1fr),
-          column-gutter: 16pt,
-          align: (center + horizon, left + horizon),
-          image("images/logo_cert.png", height: 1.75cm),
-          [
-            #text(font: ("Segoe UI", "Arial"), size: 11.8pt, weight: "bold", fill: dark-green)[CENTRO EDUCACIONAL RICO TALENTO (CERT)]
-            #v(2pt)
-            #text(font: ("Segoe UI", "Arial"), size: 9.3pt, weight: "bold", fill: rgb("#b35a1f"))[Portfólio Docente • Gabarito Técnico da Oficina e Desafios Completos do Jogo]
-            #v(1pt)
-            #text(font: ("Segoe UI", "Arial"), size: 8.8pt, fill: rgb("#1b4332"))[Soluções Comentadas em Python (Versão 1.0 / Mobile) • Novembro de 2026]
-          ],
-        ),
+        align(center)[
+          #text(font: ("Segoe UI", "Arial"), size: 11.5pt, weight: "bold", fill: dark-green)[PORTFÓLIO DOCENTE • CIÊNCIAS DA NATUREZA]
+          #v(2pt)
+          #text(font: ("Segoe UI", "Arial"), size: 9.3pt, weight: "bold", fill: rgb("#b35a1f"))[Gabarito Técnico da Oficina e Desafios Completos do Jogo]
+          #v(1pt)
+          #text(font: ("Segoe UI", "Arial"), size: 8.8pt, fill: rgb("#1b4332"))[Soluções Comentadas em Python (Versão 1.0 / Mobile)]
+        ],
       ),
     )
   ]
