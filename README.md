@@ -14,6 +14,7 @@ Cada projeto é empacotado em uma subpasta própria e autocontida, permitindo ve
 | Projeto | Público-Alvo | Eixos / Áreas | Principais Entregáveis | Pasta |
 | :--- | :--- | :--- | :--- | :--- |
 | **Oficina Colaborativa de Programação com *The Farmer Was Replaced*** | Ensino Fundamental (Anos Finais) | Pensamento Computacional, Programação em Python, Ciências da Natureza (BNCC e CNE/CEB nº 1/2022) | Proposta Pedagógica (ABNT), Caderno de Conquistas do Aluno, Gabarito do Professor, Folha de Adesivos, Auditoria Bibliográfica | [`the-farmer-was-replaced/`](the-farmer-was-replaced/) |
+| **Interclasse Multissetorial (Modelo Titular–Reserva)** | Ensino Fundamental (Anos Finais) | Ciências da Natureza, Educação Física, Língua Portuguesa, Matemática e Arte (BNCC) | Proposta Pedagógica (ABNT) e Referências Bibliográficas Primárias | [`interclasse-multissetorial/`](interclasse-multissetorial/) |
 
 ---
 
@@ -24,6 +25,10 @@ Cada projeto é empacotado em uma subpasta própria e autocontida, permitindo ve
 ├── README.md                          # Visão geral e índice do portfólio
 ├── .gitattributes                     # Normalização de fim de linha
 ├── .gitignore                         # Arquivos temporários ignorados
+├── interclasse-multissetorial/        # Projeto 2: Interclasse multissetorial (Titular–Reserva)
+│   ├── proposta_interclasse_portfolio.typ
+│   ├── proposta_interclasse_portfolio.pdf
+│   └── *.pdf                          # Fontes bibliográficas e artigos de referência
 └── the-farmer-was-replaced/           # Projeto 1: Oficina de programação com drone agrícola
     ├── README.md                      # Documentação específica e guia de compilação do projeto
     ├── proposta_pedagogica_portfolio.pdf
