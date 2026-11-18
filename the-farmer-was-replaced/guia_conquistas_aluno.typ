@@ -481,10 +481,15 @@ while not can_harvest():
 
 = Folha de Consulta Rápida (Cheat Sheet)
 
+#set text(size: 8.5pt)
+#set table(inset: (x: 5.5pt, y: 4.6pt))
+#show figure: set block(above: 0.9em, below: 1.1em)
+#show figure.caption: set text(size: 8.5pt)
+
 #figure(
   caption: [Comandos de Ação e Sensores do Drone.],
   table(
-    columns: (1.35fr, 1.05fr, 2.6fr),
+    columns: (1.35fr, 0.95fr, 2.7fr),
     align: (left + horizon, left + horizon, left + horizon),
     [Comando / Função], [Tipo / Retorno], [O que faz],
     [`harvest()`], [Ação], [Colhe a planta madura sob o drone.],
@@ -507,14 +512,14 @@ while not can_harvest():
 #figure(
   caption: [Resumo das 5 Culturas (`Entities.`).],
   table(
-    columns: (auto, 1.25fr, 1.05fr, 1.05fr, 1.1fr, 2fr),
+    columns: (auto, 0.95fr, 1.25fr, 1.1fr, 1.05fr, 1.9fr),
     align: (center + horizon, left + horizon, left + horizon, left + horizon, left + horizon, left + horizon),
     [Ícone], [`Entities.`], [Gera], [Solo], [Custo], [Regra Principal],
-    image("images/game_assets/hay.png", width: 15pt, height: 15pt, fit: "contain"), [`Grass`], [`Items.Hay`], [`Grassland`], [Grátis], [Nasce sozinha sem `plant()`.],
-    image("images/game_assets/wood.png", width: 15pt, height: 15pt, fit: "contain"), [`Bush`], [`Items.Wood`], [`Grassland`/`Soil`], [Grátis], [Exige `plant(Entities.Bush)` após colher.],
-    image("images/game_assets/carrots.png", width: 15pt, height: 15pt, fit: "contain"), [`Carrot`], [`Items.Carrot`], [`Grounds.Soil`], [`Hay` + `Wood`], [Exige solo arado com `till()`.],
-    image("images/game_assets/trees.png", width: 15pt, height: 15pt, fit: "contain"), [`Tree`], [`Items.Wood` (5x)], [`Grassland`/`Soil`], [Grátis], [Penalidade se vizinha: usar xadrez (`% 2`) e água.],
-    image("images/game_assets/pumpkins.png", width: 15pt, height: 15pt, fit: "contain"), [`Pumpkin`], [`Items.Pumpkin`], [`Grounds.Soil`], [`Items.Carrot`], [Fusão $N times N$ ($n^3$ ou $6n^2$); 20% viram `Dead_Pumpkin`.]
+    image("images/game_assets/hay.png", width: 12pt, height: 12pt, fit: "contain"), [`Grass`], [`Items.Hay`], [`Grassland`], [Grátis], [Nasce sozinha sem `plant()`.],
+    image("images/game_assets/wood.png", width: 12pt, height: 12pt, fit: "contain"), [`Bush`], [`Items.Wood`], [`Grassland`/`Soil`], [Grátis], [Exige `plant(Entities.Bush)` após colher.],
+    image("images/game_assets/carrots.png", width: 12pt, height: 12pt, fit: "contain"), [`Carrot`], [`Items.Carrot`], [`Grounds.Soil`], [`Hay` + `Wood`], [Exige solo arado com `till()`.],
+    image("images/game_assets/trees.png", width: 12pt, height: 12pt, fit: "contain"), [`Tree`], [`Items.Wood` (5x)], [`Grassland`/`Soil`], [Grátis], [Penalidade se vizinha: usar xadrez (`% 2`) e água.],
+    image("images/game_assets/pumpkins.png", width: 12pt, height: 12pt, fit: "contain"), [`Pumpkin`], [`Items.Pumpkin`], [`Grounds.Soil`], [`Items.Carrot`], [Fusão $N times N$ ($n^3$ ou $6n^2$); 20% viram `Dead_Pumpkin`.]
   )
 )
 
