@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Temporarios de renderizacao e sistema
+**/scripts/_render.html
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini

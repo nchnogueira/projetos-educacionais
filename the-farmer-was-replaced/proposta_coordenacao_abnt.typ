@@ -1,7 +1,7 @@
 // =====================================================================
 //  PROPOSTA PEDAGÓGICA E FUNDAMENTAÇÃO ACADÊMICA (PADRÃO ABNT)
-//  Finalidade: Portfólio Docente — Desenho Instrucional e Prática Pedagógica Autoral
-//  Autor: Prof. Nícolas Chenquel Nogueira (Ciências da Natureza e Pensamento Computacional)
+//  Destinatário: Coordenação Pedagógica — Centro Educacional Rico Talento (CERT)
+//  Autor: Prof. Nícolas Chenquel Nogueira (Ciências da Natureza)
 //  Normas: ABNT NBR 6022, NBR 14724, NBR 10520, NBR 6023 e NBR 6024
 // =====================================================================
 
@@ -19,7 +19,7 @@
       set text(font: "Times New Roman", size: 9.5pt)
       grid(
         columns: (1fr, auto),
-        align(left)[#emph[Portfólio Docente • Projeto Pedagógico Interdisciplinar e Computação]],
+        align(left)[#emph[Centro Educacional Rico Talento (CERT) • Proposta Pedagógica Interdisciplinar]],
         align(right)[#pg],
       )
       v(-4pt)
@@ -34,7 +34,7 @@
       v(-2pt)
       grid(
         columns: (1fr, auto),
-        align(left)[Prof. Nícolas Chenquel Nogueira • Ciências da Natureza e Educação Tecnológica],
+        align(left)[Prof. Nícolas Chenquel Nogueira • Docente de Ciências da Natureza],
         align(right)[#emph[Oficina Pedagógica • The Farmer Was Replaced]],
       )
     }
@@ -112,21 +112,20 @@
 //  CABEÇALHO INSTITUCIONAL E TÍTULO DO ARTIGO/PROPOSTA (NBR 6022)
 // =====================================================================
 
-#block(width: 100%, below: 1.4em)[
+#block(width: 100%, below: 1.2em)[
   #set par(first-line-indent: 0cm, leading: 0.6em)
   #grid(
-    columns: (1fr, auto),
-    align: (left + bottom, right + bottom),
+    columns: (auto, 1fr),
+    column-gutter: 14pt,
+    align: (left + horizon, left + horizon),
+    image("images/logo_cert.png", height: 1.6cm),
     [
-      #text(font: "Times New Roman", size: 10pt, weight: "bold", tracking: 0.8pt)[PORTFÓLIO DOCENTE • PROPOSTA PEDAGÓGICA]\
-      #v(2pt)
-      #text(font: "Times New Roman", size: 9pt, style: "italic", fill: luma(90))[Ensino Fundamental • Interdisciplinaridade Ciências & Pensamento Computacional]
-    ],
-    [
-      #text(font: "Times New Roman", size: 9pt, weight: "bold", fill: luma(80))[PROJETO AUTORAL]
+      #text(size: 11pt, weight: "bold")[CENTRO EDUCACIONAL RICO TALENTO (CERT)]\
+      #text(size: 10pt)[Coordenação Pedagógica • Ensino Fundamental (Anos Finais)]\
+      #text(size: 10pt)[Proposta de Intervenção Pedagógica Pós-Avaliações Finais (Novembro de 2026)]
     ],
   )
-  #v(5pt)
+  #v(4pt)
   #line(length: 100%, stroke: 0.8pt + black)
 ]
 
@@ -137,7 +136,7 @@
   ]
   #v(0.8em)
   #text(size: 11pt, weight: "bold")[Prof. Nícolas Chenquel Nogueira]\
-  #text(size: 10pt, style: "italic")[Docente de Ciências da Natureza e Pesquisador em Educação Tecnológica]
+  #text(size: 10pt, style: "italic")[Docente de Ciências da Natureza • Centro Educacional Rico Talento (CERT)]
 ]
 
 #v(0.8em)
@@ -151,7 +150,7 @@
 )[
   #set text(size: 10pt)
   #set par(justify: true, leading: 0.55em, spacing: 0.6em, first-line-indent: 0cm)
-          *RESUMO:* O presente documento sistematiza o desenho metodológico, a fundamentação teórica e o alinhamento normativo de uma proposta autoral de oficina colaborativa de introdução à programação textual destinada a estudantes do Ensino Fundamental (Anos Finais), concebida para períodos subsequentes a ciclos avaliativos, semanas temáticas ou módulos eletivos interdisciplinares. A proposta aproveita o lançamento da versão para dispositivos móveis (Android e iOS) do jogo de simulação e automação rural _The Farmer Was Replaced_, ambiente no qual os comandos manuais são eliminados e o manejo da propriedade é operado por um drone agrícola autônomo programável em sintaxe didática de Python. Fundamentada na convergência entre a pedagogia crítica de Paulo Freire e o construcionismo de Seymour Papert, articulados por Paulo Blikstein, José Armando Valente, Maria Candida Moraes, André Raabe e Jeannette Wing, a iniciativa concebe a tecnologia como instrumento de emancipação e autoria cognitiva, superando o currículo oculto da passividade digital por meio do ciclo reflexivo de descrição, execução e depuração de algoritmos. A intervenção está estruturada em quatro tempos de aula sob a dinâmica de programação em pares (_Pair Programming_) e organiza-se em torno de cinco culturas interdependentes que articulam o pensamento computacional a restrições agronômicas e ecológicas: Grama (ciclo contínuo while True: e varredura matricial com for i in range()), Arbusto (catálogos de constantes Entities., verificação de maturação com can_harvest() e zoneamento territorial via if/else), Cenoura (gestão da cadeia de insumos feno-madeira e controle do efeito interruptor do arado till() mediante a função clear() ou inspeção de solo com get_ground_type()), Árvore (decomposição procedural com funções próprias def, mitigação da penalidade de vizinhança direta via paridade de coordenadas com % 2 em padrão xadrez e irrigação condicional com get_water() e números decimais) e Abóbora (desafio de fusão em Mega-Abóboras $N times N$ com rendimento superlinear e tratamento de degenerações probabilísticas de 20% em Dead_Pumpkin via laços aninhados while not can_harvest():). Demonstra-se a estrita consonância da oficina com as Competências Gerais 2 e 5 da Base Nacional Comum Curricular (BNCC), com os objetivos de letramento científico da área de Ciências da Natureza (em particular a habilidade EF07CI06) e com o rol de habilidades do Complemento à BNCC de Computação (Resolução CNE/CEB nº 1/2022: EF06CO01, EF06CO02, EF06CO03, EF06CO04, EF06CO07, EF07CO01, EF07CO03, EF07CO04, EF07CO05, EF07CO06, EF08CO05, EF09CO03 e EF09CO04). Por fim, detalha-se a viabilidade logística do projeto, que prescinde de laboratórios dedicados de informática ao adotar uma estratégia responsável de BYOD (_Bring Your Own Device_), orienta-se pelo uso ético e legal de licenças de software e apresenta um modelo transparente de planejamento orçamentário para momentos de culminância formativa.
+          *RESUMO:* O presente documento submete à Coordenação Pedagógica do Centro Educacional Rico Talento (CERT) o desenho metodológico, a fundamentação teórica e o alinhamento normativo de uma oficina colaborativa de introdução à programação textual destinada a estudantes voluntários do Ensino Fundamental (Anos Finais), planejada para o período subsequente às avaliações finais de novembro de 2026. A proposta aproveita o lançamento da versão para dispositivos móveis (Android e iOS) do jogo de simulação e automação rural _The Farmer Was Replaced_, ambiente no qual os comandos manuais são eliminados e o manejo da propriedade é operado por um drone agrícola autônomo programável em sintaxe didática de Python. Fundamentada na convergência entre a pedagogia crítica de Paulo Freire e o construcionismo de Seymour Papert, articulados por Paulo Blikstein, José Armando Valente, Maria Candida Moraes, André Raabe e Jeannette Wing, a iniciativa concebe a tecnologia como instrumento de emancipação e autoria cognitiva, superando o currículo oculto da passividade digital por meio do ciclo reflexivo de descrição, execução e depuração de algoritmos. A intervenção está estruturada em quatro tempos de aula sob a dinâmica de programação em pares (_Pair Programming_) e organiza-se em torno de seis culturas interdependentes que articulam o pensamento computacional a restrições agronômicas e ecológicas: Grama (ciclo contínuo while True: e varredura matricial com for i in range()), Arbusto (catálogos de constantes Entities., verificação de maturação com can_harvest() e zoneamento territorial via if/else), Cenoura (gestão da cadeia de insumos feno-madeira e controle do efeito interruptor do arado till() mediante a função clear() ou inspeção de solo com get_ground_type()), Árvore (decomposição procedural com funções próprias def, mitigação da penalidade de vizinhança direta via paridade de coordenadas com % 2 em padrão xadrez e irrigação condicional com get_water() e números decimais), Abóbora (desafio de fusão em Mega-Abóboras $N times N$ com rendimento superlinear e tratamento de degenerações probabilísticas de 20% em Dead_Pumpkin via laços aninhados while not can_harvest():) e Girassol (definição de função simples de navegação go_to(), uso de variáveis e listas para registrar posições e contagens de pétalas via measure(), e colheita ordenada em sequência decrescente — do girassol com maior número de pétalas para o próximo — para obter o bônus de energia Items.Power). Demonstra-se a estrita consonância da oficina com as Competências Gerais 2 e 5 da Base Nacional Comum Curricular (BNCC), com os objetivos de letramento científico da área de Ciências da Natureza (em particular a habilidade EF07CI06) e com o rol de habilidades do Complemento à BNCC de Computação para os Anos Finais (Resolução CNE/CEB nº 1/2022: EF06CO01, EF06CO02, EF06CO03, EF06CO04, EF06CO07, EF07CO01, EF07CO03, EF07CO04, EF07CO05, EF07CO06, EF08CO05, EF09CO03 e EF09CO04). Por fim, detalha-se a viabilidade logística do projeto, que prescinde de laboratórios de informática institucionais ao mobilizar os celulares dos participantes, orienta-se pela aquisição ética e regular das licenças digitais pelos responsáveis legais e estabelece uma previsão orçamentária módica restrita à culminância integradora dos alunos.
 
   #v(4pt)
   *Palavras-chave:* Pensamento Computacional. Educação Emancipatória. Construcionismo. Base Nacional Comum Curricular. Ciências da Natureza. Viabilidade Pedagógica.
@@ -163,7 +162,7 @@
 
 = Introdução e Justificativa Pedagógica
 
-O encerramento dos ciclos avaliativos ou períodos dedicados a projetos interdisciplinares abrem, na rotina da Educação Básica, janelas formativas propícias para intervenções com intencionalidade pedagógica estruturada e inovadora. O presente projeto propõe ocupar esse espaço com uma oficina colaborativa de introdução à programação e ao pensamento algorítmico para os estudantes interessados. Para isso, aproveita-se o lançamento da versão compatível com sistemas móveis (Android e iOS) do jogo _The Farmer Was Replaced_.
+O encerramento do calendário de avaliações finais abre, na rotina escolar do Ensino Fundamental, uma janela temporal que frequentemente carece de intencionalidade pedagógica estruturada. O presente projeto propõe ocupar esse espaço com uma oficina voluntária e colaborativa de introdução à programação e ao pensamento algorítmico para os estudantes interessados. Para isso, aproveitamos o lançamento, em novembro de 2026, da versão compatível com sistemas móveis (Android e iOS) do jogo _The Farmer Was Replaced_.
 
 A escolha desse ambiente digital responde a uma contradição central da escolarização contemporânea. Embora os estudantes do Ensino Fundamental convivam diariamente com telefones celulares e aplicativos, essa imersão restringe-se majoritariamente ao consumo passivo de interfaces fechadas. Como adverte Blikstein (2016, p. 841), o uso tradicional da tecnologia nas escolas carrega um currículo oculto que converte os estudantes em meros consumidores de software, aos quais uma perspectiva emancipatória contrapõe o computador como matéria-prima de construção:
 
@@ -246,7 +245,7 @@ Na síntese contemporânea de Raabe, Couto e Blikstein (2020, p. 10-11), as prop
   A construção que tem lugar "na cabeça" muitas vezes acontece mais felizmente quando é apoiada por uma construção pública, "no mundo" — um castelo de areia ou um bolo, uma casa de Lego [...], um programa de computador, um poema ou uma teoria sobre o universo. Parte do que eu quero dizer com "no mundo" é que o produto pode ser mostrado, discutido, examinado, testado e admirado. (PAPERT, 1993, p. 142, tradução minha _apud_ BLIKSTEIN, 2016, p. 840).
 ]
 
-A escolha de um jogo de programação textual articulado a projetos curriculares e oficinas formativas rompe, portanto, com a falsa oposição entre rigor cognitivo e prazer no estudo. Resgatando a crítica de Paulo Freire às abordagens que reduzem o ensino a um entretenimento superficial sem exigência intelectual, Blikstein (2016, p. 846) lembra que, para Freire (1993, p. 89-90), "é importante que a criança perceba, desde o começo, que estudar é difícil e requer esforço, mas também agradável. Certas pedagogias novas exacerbam o divertido, a afetividade, em lugar da cognição". Em _The Farmer Was Replaced_, conteúdos formais como o plano cartesiano, a aritmética modular de números pares e ímpares e o balanço de insumos no solo deixam a condição escolar passiva para adquirir valor prático imediato:
+A escolha de um jogo de programação textual para o período posterior às avaliações finais de novembro rompe, portanto, com a falsa oposição entre rigor cognitivo e prazer no estudo. Resgatando a crítica de Paulo Freire às abordagens que reduzem o ensino a um entretenimento superficial sem exigência intelectual, Blikstein (2016, p. 846) lembra que, para Freire (1993, p. 89-90), "é importante que a criança perceba, desde o começo, que estudar é difícil e requer esforço, mas também agradável. Certas pedagogias novas exacerbam o divertido, a afetividade, em lugar da cognição". Em _The Farmer Was Replaced_, conteúdos formais como o plano cartesiano, a aritmética modular de números pares e ímpares e o balanço de insumos no solo deixam a condição escolar passiva para adquirir valor prático imediato:
 
 #citacao-longa[
   O verdadeiro conhecimento emancipador deve fazer com que as pessoas se sintam agentes de ação e mudança no mundo. A mera internalização da chamada "linguagem do poder" (conteúdo escolar oficial) pode dar aos alunos vantagem num teste de múltipla escolha ou no mercado de trabalho, mas essa visão utilitária do conteúdo não está ligada necessariamente ao uso que se pode fazer do conteúdo no mundo real — é conhecimento inerte. (BLIKSTEIN, 2016, p. 853).
@@ -308,7 +307,7 @@ Nas orientações metodológicas para o processo investigativo em Ciências da N
   *6.* Utilizar diferentes linguagens e tecnologias digitais de informação e comunicação para se comunicar, acessar e disseminar informações, produzir conhecimentos e resolver problemas das Ciências da Natureza de forma crítica, significativa, reflexiva e ética. (BRASIL, 2018, p. 324).
 ]
 
-Nos Anos Finais do Ensino Fundamental, etapa em que se percebe uma "ampliação progressiva da capacidade de abstração e da autonomia de ação e de pensamento" (BRASIL, 2018, p. 343), os estudantes são encorajados a explorar interações complexas entre ciência e sociedade. A simulação ecológica e produtiva de _The Farmer Was Replaced_ permite modelar cadeias de dependência de recursos (feno e madeira como insumos para o plantio de cenouras; cenouras como insumo para abóboras; preparo prévio do solo e competição espacial entre árvores adjacentes). Adicionalmente, a própria narrativa e mecânica do jogo trabalha de forma vivencial a habilidade *EF07CI06* do 7º ano do Ensino Fundamental:
+Nos Anos Finais do Ensino Fundamental, etapa em que se percebe uma "ampliação progressiva da capacidade de abstração e da autonomia de ação e de pensamento" (BRASIL, 2018, p. 343), os estudantes são encorajados a explorar interações complexas entre ciência e sociedade. A simulação ecológica e produtiva de _The Farmer Was Replaced_ permite modelar computacionalmente cadeias de dependência de recursos (feno e madeira como insumos para o plantio de cenouras; cenouras como insumo para abóboras; preparo prévio do solo e competição espacial entre árvores adjacentes). Adicionalmente, a própria narrativa e mecânica do jogo trabalha de forma vivencial a habilidade *EF07CI06* do 7º ano do Ensino Fundamental:
 
 #citacao-longa[
   *(EF07CI06)* Discutir e avaliar mudanças econômicas, culturais e sociais, tanto na vida cotidiana quanto no mundo do trabalho, decorrentes do desenvolvimento de novos materiais e tecnologias (como automação e informatização). (BRASIL, 2018, p. 346).
@@ -318,19 +317,19 @@ Nos Anos Finais do Ensino Fundamental, etapa em que se percebe uma "ampliação 
 
 == Mapeamento das Habilidades do Complemento à BNCC de Computação (Resolução CNE/CEB nº 1/2022)
 
-Com a aprovação do Parecer CNE/CEB nº 2/2022 (BRASIL, 2022a) e a homologação da Resolução CNE/CEB nº 1, de 4 de outubro de 2022 (BRASIL, 2022b), o desenvolvimento do Pensamento Computacional tornou-se diretriz curricular obrigatória na Educação Básica brasileira. A progressão didática desenhada para esta oficina através das cinco culturas agrícolas de _The Farmer Was Replaced_ (Grama, Arbusto, Cenoura, Árvore e Abóbora) contempla de forma orgânica as habilidades oficiais do eixo Pensamento Computacional para os Anos Finais (6º ao 9º ano), reproduzidas na íntegra na Tabela 1.
+Com a aprovação do Parecer CNE/CEB nº 2/2022 (BRASIL, 2022a) e a homologação da Resolução CNE/CEB nº 1, de 4 de outubro de 2022 (BRASIL, 2022b), o desenvolvimento do Pensamento Computacional tornou-se diretriz curricular obrigatória na Educação Básica brasileira. A progressão didática desenhada para esta oficina através das seis culturas agrícolas de _The Farmer Was Replaced_ (Grama, Arbusto, Cenoura, Árvore, Abóbora e Girassol) contempla de forma orgânica as habilidades oficiais do eixo Pensamento Computacional para os Anos Finais (6º ao 9º ano), reproduzidas na íntegra na Tabela 1.
 
 #figure(
   caption: [Mapeamento entre as fases da oficina e a íntegra das habilidades da BNCC Computação para os Anos Finais (Resolução CNE/CEB nº 1/2022).],
   [
-    #set text(font: "Times New Roman", size: 8.5pt)
+    #set text(font: "Times New Roman", size: 8pt)
     #set par(justify: false, leading: 0.48em, spacing: 0.5em, first-line-indent: 0cm)
     #show raw.where(block: false): set text(font: ("IBM Plex Mono", "Courier New"), size: 8pt)
     #table(
       columns: (0.9fr, 2.25fr, 1.85fr),
       stroke: (x, y) => (
         top: if y == 0 { 1.2pt + black } else if y == 1 { 0.8pt + black } else { 0.4pt + luma(180) },
-        bottom: 1.2pt + black,
+        bottom: if y == 8 { 1.2pt + black } else { none },
         left: none,
         right: none,
       ),
@@ -342,13 +341,11 @@ Com a aprovação do Parecer CNE/CEB nº 2/2022 (BRASIL, 2022a) e a homologaçã
         [*Aplicação Prática na Oficina (_The Farmer Was Replaced_)*],
       ),
 
-      [*EF06CO01*\
-*EF06CO04*],
+      [*EF06CO01* \ *EF06CO04*],
       ["(EF06CO01) Reconhecer que entradas e saídas de algoritmos são elementos de tipos de dados." / "(EF06CO04) Compreender a definição de problema como uma relação entre entrada (insumos) e saída (resultado), identificando seus tipos (tipos de dados, por exemplo, número, string, etc.)."],
       [*Fase 1 (Grama):* Compreensão de entradas e saídas de comandos elementares (`harvest()`, `move()`) e avaliação do retorno booleano (`True`/`False`) da função de inspeção `can_harvest()`.],
 
-      [*EF06CO02*\
-*EF06CO03*],
+      [*EF06CO02* \ *EF06CO03*],
       ["(EF06CO02) Formalizar o conceito de tipos de dados como conjuntos." / "(EF06CO03) Identificar que um algoritmo pode ser uma solução genérica para um conjunto de instâncias de um mesmo problema, e usar variáveis (no sentido de parâmetros) para descrever soluções genéricas."],
       [*Fase 2 (Arbusto):* Manipulação de conjuntos de constantes (`Entities.Bush`, `Grounds.Soil`, `Items.Wood`) e introdução de parâmetros em laços de repetição (`range(get_world_size())`).],
 
@@ -356,8 +353,7 @@ Com a aprovação do Parecer CNE/CEB nº 2/2022 (BRASIL, 2022a) e a homologaçã
       ["(EF06CO07) Identificar problemas de diversas áreas do conhecimento e criar soluções usando a técnica de decomposição de problemas."],
       [*Fase 3 (Cenoura):* Decomposição da cadeia de dependência agronômica em etapas coordenadas: capina prévia com `clear()`, aragem com `till()` e semeadura condicionada a estoque de insumos.],
 
-      [*EF07CO01*\
-*EF07CO03*],
+      [*EF07CO01* \ *EF07CO03*],
       ["(EF07CO01) Compreender que automatizar a solução de um problema envolve tanto a definição de dados (representações abstratas da realidade) quanto do processo (algoritmo)." / "(EF07CO03) Criar soluções para problemas envolvendo a definição de dados usando estruturas estáticas (registros e vetores) e algoritmos e sua implementação em uma linguagem de programação."],
       [*Fase 4 (Árvore):* Implementação em linguagem textual (Python) do padrão xadrez via paridade de coordenadas (`(x + y) % 2 == 0`) e controle de variáveis contínuas com `get_water()`.],
 
@@ -365,19 +361,17 @@ Com a aprovação do Parecer CNE/CEB nº 2/2022 (BRASIL, 2022a) e a homologaçã
       ["(EF07CO04) Depurar a solução de um problema para detectar possíveis erros e garantir sua correção."],
       [*Fases 3 e 5:* Depuração ativa do efeito interruptor de `till()` e tratamento recursivo de abóboras mortas (`Dead_Pumpkin`) com laços condicionais `while not can_harvest():`.],
 
-      [*EF07CO05*\
-*EF07CO06*],
+      [*EF07CO05* \ *EF07CO06*],
       ["(EF07CO05) Identificar subproblemas comuns em problemas maiores e a possibilidade do reuso de soluções." / "(EF07CO06) Colaborar e cooperar na proposta e execução de soluções algorítmicas utilizando decomposição e reuso no processo de solução."],
-      [*Transversal (Fases 1 a 5):* Dinâmica colaborativa de Programação em Pares (_Pair Programming_) e modularização de rotinas agrícolas em funções próprias reaproveitáveis (`def`).],
+      [*Transversal (Fases 1 a 6):* Dinâmica colaborativa de Programação em Pares (_Pair Programming_) e modularização de rotinas agrícolas em funções próprias reaproveitáveis (`def`), incluindo a função parametrizada de deslocamento `go_to(x, y)`.],
 
       [*EF08CO05*],
       ["(EF08CO05) Identificar problemas de diversas áreas e criar soluções, de forma individual e colaborativa, usando algoritmos sobre listas e recursão."],
-      [*Fases 4 e 5:* Criação colaborativa de soluções algorítmicas estruturadas para gestão de múltiplos canteiros e substituição iterativa de culturas perecíveis.],
+      [*Fases 5 e 6 (Abóbora e Girassol):* Criação colaborativa de soluções algorítmicas estruturadas, culminando no uso de variáveis do tipo lista (`list`) para registrar coordenadas e contagens de pétalas (`measure()`) e colher os girassóis em ordem decrescente (do maior número de pétalas para o próximo).],
 
-      [*EF09CO03*\
-*EF09CO04*],
+      [*EF09CO03* \ *EF09CO04*],
       ["(EF09CO03) Identificar problemas similares e a possibilidade do reuso de soluções, usando a técnica de generalização." / "(EF09CO04) Construir soluções de problemas usando a técnica de generalização, permitindo o reuso de soluções de problemas em outros contextos, aperfeiçoando e articulando saberes escolares."],
-      [*Fase 5 (Mega-Abóbora):* Generalização do algoritmo de plantio para matrizes de dimensão arbitrária $N times N$, transferindo a lógica para terrenos escaláveis.],
+      [*Fases 5 e 6 (Mega-Abóbora e Girassol):* Generalização do algoritmo de plantio para matrizes de dimensão arbitrária $N times N$ e abstração do deslocamento por coordenadas via função genérica `go_to(x, y)`.],
     )
   ],
 )
@@ -388,7 +382,7 @@ Com a aprovação do Parecer CNE/CEB nº 2/2022 (BRASIL, 2022a) e a homologaçã
 
 = O Ambiente Simulado e as Mecânicas do Jogo _The Farmer Was Replaced_
 
-Para que a leitura do desenho metodológico desta oficina seja plenamente compreensível a educadores e gestores que não tiveram contato prévio com o jogo ou com linguagens de programação, esta seção apresenta o funcionamento de _The Farmer Was Replaced_, seus objetivos, sua interface e as regras ecológicas e lógicas das cinco culturas agrícolas selecionadas para a atividade.
+Para que a leitura do desenho metodológico desta oficina seja plenamente compreensível a educadores e gestores que não tiveram contato prévio com o jogo ou com linguagens de programação, esta seção apresenta o funcionamento de _The Farmer Was Replaced_, seus objetivos, sua interface e as regras ecológicas e lógicas das seis culturas agrícolas selecionadas para a atividade.
 
 == O Que é o Jogo, Qual é o Seu Objetivo e Como Opera a Interface
 
@@ -452,13 +446,11 @@ Dentro desse espaço, todas as instruções que o estudante escreve para o drone
 1. *Comandos de Ação (Verbos com parênteses `()`):* São ordens diretas que modificam o mundo físico ou movem o drone. Na gramática do Python, toda ação é seguida de abre e fecha parênteses. Quando escrevemos `harvest()`, ordenamos ao drone que colha a planta imediatamente abaixo dele. Quando uma ação precisa de uma informação complementar (chamada de *argumento*), essa informação é colocada dentro dos parênteses: para mover o drone, escrevemos `move(North)` ou `move(East)`; para semear uma cultura, indicamos qual planta desejamos dentro de `plant(...)`; para regar o canteiro e acelerar o crescimento, usamos `use_item(Items.Water)`.
 2. *Sensores do Drone (Perguntas sobre o ambiente):* Além de agir, o drone possui sensores que inspecionam o terreno sem alterá-lo. A função `can_harvest()`, por exemplo, funciona como uma pergunta direta ao sensor óptico do drone: _"A planta embaixo de mim já está madura e pronta para ser colhida?"_. O sensor devolve apenas uma de duas respostas lógicas possíveis: `True` (Verdadeiro, pode colher) ou `False` (Falso, ainda está crescendo ou morreu). Outros sensores informam o endereço atual do drone no tabuleiro (`get_pos_x()` e `get_pos_y()`), o tamanho da largura da fazenda (`get_world_size()`), o tipo de solo daquele quadrado (`get_ground_type()`) ou o nível de umidade da terra (`get_water()`, que retorna um número decimal entre `0.0` para solo seco e `1.0` para solo encharcado).
 3. *Catálogos de Constantes (Objetos com ponto `.`):* Um leitor iniciante pode estranhar por que, ao mandar plantar um arbusto, o código exige escrever `plant(Entities.Bush)` em vez de apenas `plant(Bush)`. Na linguagem do jogo, para evitar que dezenas de nomes de plantas, solos, itens de estoque e chapéus fiquem misturados, os elementos são guardados dentro de quatro "catálogos" (denominados tecnicamente *objetos* ou *enumerações*):
-  - `Entities.` reúne tudo o que é vivo e pode ocupar um quadrado da fazenda (ex.: `Entities.Grass`, `Entities.Bush`, `Entities.Carrot`, `Entities.Tree`, `Entities.Pumpkin`).
+  - `Entities.` reúne tudo o que é vivo e pode ocupar um quadrado da fazenda (ex.: `Entities.Grass`, `Entities.Bush`, `Entities.Carrot`, `Entities.Tree`, `Entities.Pumpkin`, `Entities.Sunflower`).
   - `Grounds.` reúne os estados físicos do chão: pastagem natural de grama (`Grounds.Grassland`) ou terra arada (`Grounds.Soil`).
-  - `Items.` reúne os produtos colhidos e os insumos guardados no armazém (ex.: `Items.Hay`, `Items.Wood`, `Items.Carrot`, `Items.Pumpkin`, `Items.Water`).
+  - `Items.` reúne os produtos colhidos e os insumos guardados no armazém (ex.: `Items.Hay`, `Items.Wood`, `Items.Carrot`, `Items.Pumpkin`, `Items.Power`, `Items.Water`).
   - `Hats.` reúne os chapéus que podem ser colocados no drone por diversão estética (ex.: `Hats.Straw_Hat`).
   O sinal de ponto (`.`) funciona exatamente como abrir uma pasta ou gaveta etiquetada: escrever `Entities.Carrot` significa abrir o catálogo de entidades vivas e retirar de lá a referência da Cenoura.
-#pagebreak()
-
 4. *Estruturas de Controle (Repetição, Decisão e Criação de Funções):* Se o aluno escrevesse apenas uma lista de ações soltas, o drone executaria cada linha uma única vez e pararia em poucos segundos. Para criar automação real, o jogo utiliza estruturas de controle cuja primeira linha termina sempre com dois-pontos (`:`) e cujas ordens internas ficam recuadas para a direita (*indentadas* com a tecla `Tab`), indicando visualmente quais comandos pertencem àquele bloco:
   - _Ciclo contínuo (`while True:`):_ A palavra `while` significa "enquanto". A estrutura `while True:` ordena ao drone que repita todas as instruções recuadas dentro dela indefinidamente, voltando ao topo assim que termina a última linha.
   - _Repetição contada (`for i in range(n):`):_ Repete um conjunto de ações um número exato `n` de vezes. Combinada ao sensor de tamanho do mapa na forma `for i in range(get_world_size()):`, permite que o drone dê exatamente o número de passos necessários para percorrer uma coluna inteira, independentemente de a fazenda ter tamanho 3, 4 ou 10.
@@ -474,7 +466,7 @@ Dentro desse espaço, todas as instruções que o estudante escreve para o drone
     #table(
       columns: (0.95fr, 1.45fr, 2.6fr),
       stroke: (x, y) => (
-        top: if y == 0 { 1.2pt + black } else if y == 1 or y == 7 or y == 12 { 0.7pt + luma(100) } else {
+        top: if y == 0 { 1.2pt + black } else if y == 1 or y == 7 or y == 13 { 0.7pt + luma(100) } else {
           0.35pt + luma(200)
         },
         bottom: 1.2pt + black,
@@ -483,11 +475,9 @@ Dentro desse espaço, todas as instruções que o estudante escreve para o drone
       ),
       inset: (x: 5pt, y: 4.5pt),
       align: (left + top, left + top, left + top),
-      table.header(
-        [*Categoria*],
-        [*Comando ou Estrutura*],
-        [*O que realiza na prática dentro da fazenda simulada*],
-      ),
+      [*Categoria*],
+      [*Comando ou Estrutura*],
+      [*O que realiza na prática dentro da fazenda simulada*],
 
       table.cell(rowspan: 6)[*Ações\ Físicas*],
       [`harvest()`],
@@ -503,7 +493,7 @@ Dentro desse espaço, todas as instruções que o estudante escreve para o drone
       [`clear()`],
       [Limpa toda a fazenda para o estado original de grama e leva o drone a `(0, 0)`.],
 
-      table.cell(rowspan: 5)[*Sensores\ do Drone*],
+      table.cell(rowspan: 6)[*Sensores\ do Drone*],
       [`can_harvest()`],
       [Retorna `True` (Verdadeiro) se a planta está viva e madura, ou `False` caso contrário.],
       [`get_pos_x()`, `get_pos_y()`],
@@ -514,8 +504,10 @@ Dentro desse espaço, todas as instruções que o estudante escreve para o drone
       [Informa se o chão sob o drone é grama (`Grounds.Grassland`) ou arado (`Grounds.Soil`).],
       [`get_water()`],
       [Informa o nível de umidade do solo sob o drone (decimal entre `0.0` seco e `1.0` máximo).],
+      [`measure()`],
+      [Mede uma propriedade da planta sob o drone, como o número de pétalas de um girassol (`7` a `15`).],
 
-      table.cell(rowspan: 5)[*Estruturas\ de Controle*],
+      table.cell(rowspan: 6)[*Estruturas\ de Controle\ e Dados*],
       [`while True:`],
       [Mantém o programa funcionando em ciclo contínuo sem parar.],
       [`while not can_harvest():`],
@@ -524,15 +516,17 @@ Dentro desse espaço, todas as instruções que o estudante escreve para o drone
       [Repete um bloco de instruções exatamente `n` vezes seguidas.],
       [`if / elif / else:`],
       [Escolhe qual ação executar de acordo com uma condição lógica ou matemática.],
-      [`def minha_rotina():`],
-      [Cria um comando personalizado que pode ser reaproveitado pelo estudante.],
+      [`def go_to(x, y):`],
+      [Cria um comando personalizado (com ou sem parâmetros) reutilizável, como navegar até `(x, y)`.],
+      [`lista = []` / `.append()`],
+      [Armazena coleções ordenadas de valores (como coordenadas ou pétalas) em variáveis para consulta posterior.],
     )
   ],
 )
 
-== A Cadeia Ecológica e as Regras das Cinco Culturas Selecionadas
+== A Cadeia Ecológica e as Regras das Seis Culturas Selecionadas
 
-A riqueza pedagógica de _The Farmer Was Replaced_ reside no fato de que as plantas não são meros desenhos diferentes na tela: cada espécie possui regras próprias de reprodução, exigência de solo, custo de insumos e convivência espacial. Além disso, as cinco culturas escolhidas para a oficina formam uma *cadeia ecológica e econômica interdependente*, na qual o produto colhido nas plantas iniciais serve de matéria-prima obrigatória para semear as culturas mais avançadas. A seguir, detalha-se o funcionamento de cada uma delas na ordem em que serão apresentadas aos estudantes.
+A riqueza pedagógica de _The Farmer Was Replaced_ reside no fato de que as plantas não são meros desenhos diferentes na tela: cada espécie possui regras próprias de reprodução, exigência de solo, custo de insumos e convivência espacial. Além disso, as seis culturas escolhidas para a oficina formam uma *cadeia ecológica e econômica interdependente*, na qual o produto colhido nas plantas iniciais serve de matéria-prima obrigatória para semear as culturas mais avançadas. A seguir, detalha-se o funcionamento de cada uma delas na ordem em que serão apresentadas aos estudantes.
 
 === Grama (`Entities.Grass`) e a Produção de Feno (`Items.Hay`)
 A Grama é a vegetação nativa que cobre a fazenda no início do jogo. Do ponto de vista das regras da simulação, ela possui três propriedades que acolhem o estudante iniciante: (a) nasce espontaneamente sobre o solo padrão de pastagem (`Grounds.Grassland`); (b) não exige o uso do comando `plant()`, pois volta a brotar sozinha logo após ser cortada; e (c) é totalmente gratuita, não consumindo nenhum item do estoque para crescer. Quando colhida com `harvest()`, cada touceira de grama fornece *Feno (`Items.Hay`)*. Seu papel no jogo é permitir que a dupla compreenda o funcionamento do ciclo contínuo (`while True:`) e aprenda a fazer o drone percorrer todas as linhas e colunas do tabuleiro sem o risco de paralisar a fazenda por falta de recursos.
@@ -598,7 +592,7 @@ Como dispor o maior número possível de árvores no tabuleiro sem que nenhuma t
 Adicionalmente, como as árvores possuem um tempo base de maturação mais longo do que as culturas anteriores, esta quarta etapa introduz a mecânica de *irrigação do solo (`Items.Water` e `get_water()`)*. Na árvore de tecnologias, o estudante desbloqueia tanques de água que são reabastecidos automaticamente em pequenos intervalos de tempo. Quando o drone executa o comando `use_item(Items.Water)`, ele despeja água sobre o quadrado atual, elevando o nível de umidade daquela porção de terra. No jogo, a umidade varia em uma escala contínua de números decimais entre `0.0` (solo completamente seco) e `1.0` (solo totalmente encharcado, no qual as plantas crescem até cinco vezes mais rápido) e evapora gradualmente com o passar dos segundos. Como o estoque de tanques de água é limitado, regar todos os quadrados sem critério esgota rapidamente o reservatório. Para solucionar esse problema, o estudante programa o drone para ler o sensor de umidade `get_water()` e estabelecer um limiar de decisão com números decimais (por exemplo, `if get_water() < 0.5: use_item(Items.Water)`), garantindo que a irrigação só seja acionada quando a umidade do solo cair abaixo de 50%.
 
 === Abóbora (`Entities.Pumpkin`), Fusão de Matriz $N times N$ e a Abóbora Morta (`Dead_Pumpkin`)
-A quinta e última cultura abordada na oficina é a *Abóbora (`Entities.Pumpkin`)*, que exige solo arado (`Grounds.Soil`) e consome *Cenouras (`Items.Carrot`)* do estoque a cada semente plantada, completando a cadeia ecológica iniciada na grama (Feno + Madeira $->$ Cenoura $->$ Abóbora). A abóbora distingue-se de todas as demais plantas do jogo por combinar duas mecânicas simultâneas que desafiam a lógica sequencial simples:
+A quinta cultura abordada na oficina é a *Abóbora (`Entities.Pumpkin`)*, que exige solo arado (`Grounds.Soil`) e consome *Cenouras (`Items.Carrot`)* do estoque a cada semente plantada, completando a cadeia ecológica iniciada na grama (Feno + Madeira $->$ Cenoura $->$ Abóbora). A abóbora distingue-se de todas as demais plantas do jogo por combinar duas mecânicas simultâneas que desafiam a lógica sequencial simples:
 
 #figure(
   kind: image,
@@ -640,10 +634,20 @@ A quinta e última cultura abordada na oficina é a *Abóbora (`Entities.Pumpkin
 
 Uma abóbora morta produz dois efeitos críticos: ela não pode ser colhida (o sensor `can_harvest()` retorna `False` sobre ela) e a sua presença abre um "furo" no quadrado $N times N$, impedindo que a Mega-Abóbora se forme. Por outro lado, o jogo permite que o drone plante uma semente nova de abóbora diretamente por cima de uma `Dead_Pumpkin`, substituindo a planta morta sem precisar arar a terra novamente.
 
-Do ponto de vista do pensamento computacional, essa mecânica exige que os estudantes que alcançarem a última fase abandonem o modelo de "passar colhendo tudo imediatamente" e dividam seu algoritmo em etapas distintas (*decomposição*): primeiro, plantar abóboras em toda a matriz; segundo, percorrer o tabuleiro verificando cada casa com um laço local (`while not can_harvest(): plant(Entities.Pumpkin)`), de modo que o drone replante e aguarde apenas as casas onde a abóbora morreu até que se tornem vivas e maduras; e terceiro, quando todas as casas do quadrado $N times N$ tiverem passado na inspeção e se fundido na Mega-Abóbora (Figura 4b), executar um único comando `harvest()` para recolher toda a safra. A Tabela 3 resume o encadeamento completo dessas cinco culturas.
+Do ponto de vista do pensamento computacional, essa mecânica exige que os estudantes que alcançarem essa etapa abandonem o modelo de "passar colhendo tudo imediatamente" e dividam seu algoritmo em etapas distintas (*decomposição*): primeiro, plantar abóboras em toda a matriz; segundo, percorrer o tabuleiro verificando cada casa com um laço local (`while not can_harvest(): plant(Entities.Pumpkin)`), de modo que o drone replante e aguarde apenas as casas onde a abóbora morreu até que se tornem vivas e maduras; e terceiro, quando todas as casas do quadrado $N times N$ tiverem passado na inspeção e se fundido na Mega-Abóbora (Figura 4b), executar um único comando `harvest()` para recolher toda a safra.
+
+=== Girassol (`Entities.Sunflower`), Função `go_to()`, Listas e Colheita Ordenada por Pétalas
+A sexta e última cultura contemplada na oficina é o *Girassol (`Entities.Sunflower`)*, que também requer solo arado (`Grounds.Soil`), consome *Cenouras (`Items.Carrot`)* no plantio e produz *Energia (`Items.Power`)*, um recurso especial que dobra a velocidade de operação e deslocamento do drone enquanto houver carga disponível.
+
+Diferentemente das culturas anteriores, o girassol desloca o desafio lógico da geometria fixa do tabuleiro para a *estruturação de dados e ordenação*:
+1. *A Regra do Bônus de Energia ($8 times$) por Pétalas:* cada girassol nasce com uma quantidade aleatória entre *7 e 15 pétalas*, valor que pode ser consultado pelo sensor `measure()`. Sempre que houver *pelo menos 10 girassóis* plantados simultaneamente no campo e o drone colher o exemplar com o *maior número de pétalas* primeiro, a colheita rende um *bônus de $8 times$ de Energia (`Items.Power`)*. Em seguida, o algoritmo deve buscar o próximo girassol com maior quantidade de pétalas, e assim sucessivamente (em ordem decrescente, de 15 até 7); caso colha uma flor menor enquanto existir outra com mais pétalas no terreno, o bônus é perdido.
+2. *A Necessidade de Navegação Direcionada (`def go_to(x, y):`):* nas fases anteriores, o drone percorria o campo de forma cega, coluna após coluna. Para ir diretamente até o girassol vencedor sem perder tempo nem colher flores menores no caminho, o estudante precisa definir uma função simples com parâmetros — como `go_to(x, y)` — que compare a posição atual (`get_pos_x()`, `get_pos_y()`) com o destino `(x, y)` e mova o drone até lá.
+3. *Variáveis Estruturadas em Listas (`list`):* para evitar varreduras repetitivas e lembrar onde está cada flor após o plantio, o estudante é introduzido ao conceito de variáveis compostas na forma de *listas* (`[]`), registrando as coordenadas `(x, y)` e as contagens de pétalas lidas por `measure()` durante a semeadura para, em seguida, localizar o máximo atual, deslocar-se com `go_to()`, colher o maior girassol primeiro e repetir o processo para o próximo da sequência.
+
+A Tabela 3 resume o encadeamento completo dessas seis culturas.
 
 #figure(
-  caption: [Quadro comparativo da cadeia produtiva, requisitos de solo e regras lógicas das cinco culturas da oficina.],
+  caption: [Quadro comparativo da cadeia produtiva, requisitos de solo e regras lógicas das seis culturas da oficina.],
   [
     #set text(font: "Times New Roman", size: 9pt)
     #set par(justify: false, leading: 0.5em, spacing: 0.6em, first-line-indent: 0cm)
@@ -658,13 +662,11 @@ Do ponto de vista do pensamento computacional, essa mecânica exige que os estud
       ),
       inset: (x: 4.5pt, y: 5pt),
       align: (left + top, left + top, left + top, left + top, left + top),
-      table.header(
-        [*Cultura (`Entities`)*],
-        [*Item Gerado*],
-        [*Solo Exigido*],
-        [*Custo de Plantio*],
-        [*Comportamento no Jogo e Trava Lógica Associada*],
-      ),
+      [*Cultura (`Entities`)*],
+      [*Item Gerado*],
+      [*Solo Exigido*],
+      [*Custo de Plantio*],
+      [*Comportamento no Jogo e Trava Lógica Associada*],
 
       [*1. Grama*\ `Entities.Grass`],
       [Feno\ `Items.Hay`],
@@ -695,13 +697,17 @@ Do ponto de vista do pensamento computacional, essa mecânica exige que os estud
       [Solo Arado\ `Grounds.Soil`],
       [Cenouras\ `Items.Carrot`],
       [Quadrado $N times N$ maduro funde-se em Mega-Abóbora ($n^3$ ou $6n^2$), mas 20% viram `Dead_Pumpkin`. Exige separar plantio da colheita e usar `while not can_harvest():`.],
+
+      [*6. Girassol*\ `Entities.Sunflower`],
+      [Energia\ `Items.Power`],
+      [Solo Arado\ `Grounds.Soil`],
+      [Cenouras\ `Items.Carrot`],
+      [Nasce com 7 a 15 pétalas (`measure()`). Com $>= 10$ flores no campo, colher da maior para a menor rende bônus $8 times$. Exige função `go_to()`, variáveis em listas (`list`) e seleção decrescente.],
     )
   ],
 )
 
 // =====================================================================
-#pagebreak()
-
 //  SEÇÃO 5: DESENHO METODOLÓGICO DA INTERVENÇÃO
 // =====================================================================
 
@@ -717,7 +723,7 @@ O formato metodológico do evento foi intencionalmente desenhado como uma marato
 
 Como os estudantes participantes partirão do marco zero na linguagem de programação, o encontro opera sob o princípio das "ferramentas sem 'dono'" (BLIKSTEIN, 2016, p. 852), convertendo a tecnologia em um "novo cavalo de Troia" capaz de instaurar "um aprendizado libertador, profundo e emancipatório" (BLIKSTEIN, 2016, p. 855). Os alunos trabalharão em duplas no modelo de programação em pares (_Pair Programming_), alternando a cada conquista os papéis de *Piloto* (quem digita o código no celular) e *Navegador* (quem lê o Caderno de Conquistas, analisa o comportamento do drone na tela e propõe hipóteses lógicas).
 
-== Progressão Pedagógica das Cinco Culturas Agrícolas (Sem Entrega de Respostas Prontas)
+== Progressão Pedagógica das Seis Culturas Agrícolas (Sem Entrega de Respostas Prontas)
 
 Para preservar a autonomia intelectual dos estudantes e garantir que ocorra o ciclo _descrição-execução-reflexão-depuração_ (VALENTE, 2016, p. 871), o *Caderno de Conquistas e Desafios do Aluno* elaborado para o evento *não fornece o código pronto da solução*. Além de integrar as artes e _sprites_ originais extraídos diretamente do motor do jogo para ilustrar cada entidade e insumo agrícola, o material realiza a curadoria dos marcos de conquista (*Achievements*) oficiais da plataforma Steam pertinentes ao escopo formativo da oficina — abrangendo desde o primeiro programa executado (*Hello World*) e a valorização pedagógica da depuração de erros de execução (*Error* / "Detetive de Bugs") até o domínio das estruturas algorítmicas avançadas. Em cada fase, o guia apresenta a regra biológica/mecânica da planta, as peças sintáticas da linguagem, a insígnia oficial do jogo e a problematização lógica:
 
@@ -731,7 +737,9 @@ Para preservar a autonomia intelectual dos estudantes e garantir que ocorra o ci
 4. *Fase 4 — Árvore (`Entities.Tree`): Funções Próprias (`def`), Paridade no Padrão Xadrez (`% 2`) e Irrigação (`get_water()`):*
   - _Conquista 05 (Arquitetura em Xadrez e Irrigação Inteligente):_ Árvores sofrem severa penalidade de crescimento quando plantadas adjacentes umas às outras na vertical ou na horizontal e demandam maior tempo de maturação. O desafio exige que os estudantes criem uma função própria (`def`) para organizar duas rotinas simultâneas: (a) utilizar comparações lógicas e o operador de resto da divisão inteira por 2 (`% 2`) sobre `get_pos_x()` e `get_pos_y()` (identificando coordenadas pares e ímpares) para alternar automaticamente entre o plantio de uma Árvore (`Entities.Tree`) e de uma Cenoura (`Entities.Carrot`), formando um padrão xadrez perfeito; e (b) monitorar a umidade do solo por meio do sensor `get_water()`, aplicando uma comparação com número decimal (`if get_water() < 0.5: use_item(Items.Water)`) para acelerar o crescimento das plantas sem desperdiçar os tanques de água da fazenda.
 5. *Fase 5 — Abóbora (`Entities.Pumpkin`): Fusão $N times N$, Abóboras Mortas e Laços Aninhados (`while not can_harvest():`):*
-  - _Conquista 06 (O Desafio da Grande Abóbora):_ A abóbora exige solo arado, consome cenouras e funde-se em uma Mega-Abóbora quando todas as plantas de um quadrado $N times N$ amadurecem simultaneamente (rendendo $n^3$ até $5 times 5$ e $6n^2$ para $n >= 6$). Contudo, cerca de 20% das abóboras degeneram ao crescer, tornando-se abóboras mortas (`Entities.Dead_Pumpkin`) nas quais `can_harvest()` retorna `False`. Caso o tempo da oficina permita que as duplas mais adiantadas alcancem este estágio, o guia orienta os alunos a perceberem uma solução matemática elegante: sem precisar armazenar matrizes complexas de estado ou consultar `get_entity_type()`, o estudante pode separar a etapa de plantio da etapa de colheita e utilizar um laço `while not can_harvest(): plant(Entities.Pumpkin)` em cada casa para substituir abóboras mortas até que toda a matriz $N times N$ esteja viva e fundida.
+  - _Conquista 06 (O Desafio da Grande Abóbora):_ A abóbora exige solo arado, consome cenouras e funde-se em uma Mega-Abóbora quando todas as plantas de um quadrado $N times N$ amadurecem simultaneamente (rendendo $n^3$ até $5 times 5$ e $6n^2$ para $n >= 6$). Contudo, cerca de 20% das abóboras degeneram ao crescer, tornando-se abóboras mortas (`Entities.Dead_Pumpkin`) nas quais `can_harvest()` retorna `False`. Caso o tempo da oficina permita que as duplas alcancem este estágio, o guia orienta os alunos a perceberem uma solução matemática elegante: sem precisar armazenar matrizes complexas de estado ou consultar `get_entity_type()`, o estudante pode separar a etapa de plantio da etapa de colheita e utilizar um laço `while not can_harvest(): plant(Entities.Pumpkin)` em cada casa para substituir abóboras mortas até que toda a matriz $N times N$ esteja viva e fundida.
+6. *Fase 6 — Girassol (`Entities.Sunflower`): Função `go_to()`, Variáveis em Listas (`list`) e Colheita Decrescente por Pétalas:*
+  - _Conquista 07 (Energia Máxima dos Girassóis):_ Como etapa de culminância para as duplas mais avançadas, o girassol exige solo arado (`Grounds.Soil`) e produz energia (`Items.Power`), dobrando a velocidade do drone. Cada flor nasce com 7 a 15 pétalas (lidas com `measure()`), e o jogo concede um bônus de $8 times$ apenas quando existem ao menos 10 girassóis no campo e a colheita ocorre estritamente do exemplar com maior número de pétalas para o próximo, em ordem decrescente. Sem fornecer o código pronto, o guia desafia os estudantes a definirem uma função simples de navegação com parâmetros (`def go_to(x, y):`), utilizarem variáveis estruturadas em listas (`list`) para guardar as coordenadas e pétalas medidas durante o plantio e implementarem a lógica de seleção para colher primeiro o girassol mais rico em pétalas e prosseguir sucessivamente até o menor.
 
 // =====================================================================
 //  SEÇÃO 6: AVALIAÇÃO FORMATIVA E RESULTADOS ESPERADOS
@@ -747,13 +755,13 @@ Por conseguinte, como demonstram as investigações analisadas por Valente (2016
   [...] as implicações dessas atividades desenvolvidas pelos alunos devem ser estudadas por meio de observações das atividades que realizam e por meio de atividades que permitam entender o grau de consciência que os alunos têm sobre os conceitos relacionados com o pensamento computacional. [...] o foco da avaliação não deve ser se o aluno aprendeu ou não a programar, mas o nível de consciência que ele tem sobre conceitos computacionais e como isso se manifesta nas diversas atividades que realiza. (VALENTE, 2016, p. 892).
 ]
 
-Na dinâmica da metodologia proposta, cada conquista desbloqueada no _Caderno de Conquistas do Aluno_ funciona como um marco de verificação qualitativa (*Diário de Depuração da Equipe*) articulado a uma estratégia de *gamificação tátil por insígnias físicas (adesivos colecionáveis)*. Ao concluir uma fase, a dupla apresenta oralmente ao professor como estruturou seu algoritmo e como superou os erros encontrados no percurso; uma vez validado o domínio conceitual da estrutura (como o laço contínuo `while True`, a decisão condicional `if / can_harvest()`, a varredura matricial `for i in range()`, o preparo de solo `till()`, a paridade em xadrez `% 2 == 0`, o controle hídrico `get_water()` ou a regeneração da Mega-Abóbora com `while not can_harvest()`), os estudantes recebem o respectivo *selo adesivo circular* para colar no espaço demarcado de seu caderno. Esse artefato físico materializa de forma visível e afetiva o progresso cognitivo da equipe sem recorrer a rankings competitivos, consolidando uma experiência autêntica de autoria tecnológica, cooperação intelectual e letramento científico no encerramento da atividade formativa.
+No evento do Centro Educacional Rico Talento (CERT), cada conquista desbloqueada no _Caderno de Conquistas do Aluno_ funciona como um marco de verificação qualitativa (*Diário de Depuração da Equipe*) articulado a uma dinâmica de *gamificação tátil por insígnias físicas (adesivos colecionáveis)*. Ao concluir uma fase, a dupla apresenta oralmente ao professor como estruturou seu algoritmo e como superou os erros encontrados no percurso; uma vez validado o domínio conceitual da estrutura (como o laço contínuo `while True`, a decisão condicional `if / can_harvest()`, a varredura matricial `for i in range()`, o preparo de solo `till()`, a paridade em xadrez `% 2 == 0`, o controle hídrico `get_water()`, a regeneração da Mega-Abóbora com `while not can_harvest()`, a função parametrizada `go_to()`, o uso de variáveis em listas `list` ou a colheita ordenada por número de pétalas no Girassol), os estudantes recebem o respectivo *selo adesivo circular* para colar no espaço demarcado de seu caderno. Esse artefato físico materializa de forma visível e afetiva o progresso cognitivo da equipe sem recorrer a rankings competitivos, consolidando uma experiência autêntica de autoria tecnológica, cooperação intelectual e letramento científico no encerramento do ano letivo.
 
 // =====================================================================
 //  SEÇÃO 7: LOGÍSTICA OPERACIONAL, RECURSOS E ORÇAMENTO
 // =====================================================================
 
-= Planejamento Logístico, Gestão de Recursos e Viabilidade Orçamentária
+= Logística Operacional, Recursos e Previsão Orçamentária
 
 == Dinâmica de Sala e Organização do Trabalho
 
@@ -761,26 +769,26 @@ A oficina foi dimensionada para um período concentrado de aproximadamente quatr
 
 == Recursos Tecnológicos e Diretrizes de Conformidade Ético-Digital
 
-A execução do projeto não requer reserva de laboratórios dedicados de informática nem a disponibilização prévia de computadores, uma vez que a atividade apoia-se inteiramente no uso dos dispositivos móveis (_smartphones_ Android ou iOS) dos próprios participantes mediante estratégia pedagógica de BYOD (_Bring Your Own Device_).
+A execução do projeto não requer reserva de laboratórios de informática nem a disponibilização de computadores pela instituição, uma vez que a atividade apoia-se inteiramente no uso dos dispositivos móveis (_smartphones_ Android ou iOS) dos próprios participantes.
 
-No que tange ao acesso ao software, o jogo didático _The Farmer Was Replaced_ é disponibilizado comercialmente nas lojas oficiais de aplicativos (Google Play Store e App Store) pelo valor aproximado de *R\$ 25,00 na plataforma Android (Google Play Store)* e *R\$ 30,00 na plataforma iOS (App Store)* por licença. Cabe destacar que tal investimento recai sobre o próprio estudante interessado (ou seus responsáveis legais), haja vista que a licença adquirida vincula-se à conta pessoal do usuário na respectiva loja, sendo, portanto, individual e intransferível. Esse modelo confere um benefício formativo continuado: após o término das atividades escolares, o estudante mantém posse definitiva do aplicativo em seu dispositivo, podendo seguir explorando os desafios computacionais de forma contínua e autônoma.
+No que tange ao acesso ao software, o jogo didático _The Farmer Was Replaced_ é disponibilizado comercialmente nas lojas oficiais de aplicativos (Google Play Store e App Store) pelo valor aproximado de *R\$ 25,00 na plataforma Android (Google Play Store)* e *R\$ 30,00 na plataforma iOS (App Store)* por licença. Cabe destacar que tal investimento recai sobre o próprio estudante interessado (ou seus responsáveis legais), haja vista que a licença adquirida vincula-se à conta pessoal do usuário na respectiva loja, sendo, portanto, individual e intransferível. Esse modelo confere um benefício formativo continuado: após o término da oficina escolar, o aluno mantém posse definitiva do aplicativo em seu dispositivo, podendo seguir explorando os desafios computacionais de forma autônoma durante as férias escolares e nos anos letivos subsequentes.
 
-Embora existam, no ecossistema Android, mecanismos técnicos paralelos para contornar essa cobrança (como a instalação de pacotes modificados ou vias de pirataria de software), o projeto estabelece como princípio basilar o alinhamento estrito aos preceitos éticos, legais e formativos de uma cidadania digital responsável. A recusa expressa a tais expedientes constitui, em si mesma, uma oportunidade pedagógica deliberada para debater com os jovens a cidadania digital, o respeito aos direitos autorais de desenvolvedores independentes e os riscos de segurança cibernética associados a instalações não autenticadas.
+Embora existam, no ecossistema Android, mecanismos técnicos paralelos para contornar essa cobrança (como a instalação de pacotes modificados ou vias de pirataria de software), o projeto estabelece como princípio basilar o alinhamento estrito aos preceitos éticos, legais e formativos preconizados pela escola. A recusa expressa a tais expedientes constitui, em si mesma, uma oportunidade pedagógica deliberada para debater com os jovens a cidadania digital, o respeito aos direitos autorais de desenvolvedores independentes e os riscos de segurança cibernética associados a instalações não autenticadas.
 
 == Materiais Didáticos Impressos, Insígnias Adesivas e Previsão Orçamentária
 
-Para apoiar o trabalho das duplas durante a maratona, o kit didático autoral da oficina compreende dois materiais físicos complementares:
-1. *Reprodução interna do Caderno de Conquistas e Desafios do Aluno (sem custo adicional de aquisição):* cada dupla (ou estudante) utiliza um exemplar impresso do guia ilustrado, dimensionado em *21 páginas A4* (aproximadamente *11 folhas A4 por exemplar* em impressão frente e verso). Por utilizar insumos regulares de papelaria e reprografia já disponíveis na infraestrutura escolar, esse item não gera despesa extraordinária.
-2. *Aquisição de papel fotográfico adesivo para as Cartelas de Conquistas:* cada folha A4 diagramada comporta 12 selos circulares colecionáveis referentes aos marcos de programação e às insígnias do jogo. Para a confecção dessas cartelas, prevê-se a aquisição de *1 pacote de papel fotográfico adesivo A4 (com 50 folhas)*, cujo custo médio de mercado é de aproximadamente *R\$ 25,00* (suprindo integralmente as equipes participantes).
+Para apoiar o trabalho das duplas durante a maratona, o kit didático da oficina compreende dois materiais físicos complementares:
+1. *Reprodução interna do Caderno de Conquistas e Desafios do Aluno (sem custo adicional de aquisição):* cada dupla (ou estudante) utilizará um exemplar impresso do guia ilustrado, dimensionado em *21 páginas A4* (aproximadamente *11 folhas A4 por exemplar* em impressão frente e verso). Por utilizar insumos básicos de papelaria e reprografia que a escola já possui em seu estoque regular, esse item não demanda aporte financeiro extra.
+2. *Aquisição de papel fotográfico adesivo para as Cartelas de Conquistas:* cada folha A4 diagramada comporta 12 selos circulares colecionáveis referentes aos marcos de programação e às insígnias do jogo. Para viabilizar a impressão dessas cartelas com qualidade visual e aderência adequadas, solicita-se a aquisição de *1 pacote de papel fotográfico adesivo A4 (com 50 folhas)*, cujo valor de mercado é de aproximadamente *R\$ 25,00* (suprindo com folga toda a turma participante e gerando reserva técnica).
 
-Adicionalmente, como marco de culminância do projeto e celebração coletiva do percurso trilhado no Caderno de Conquistas, prevê-se um momento de confraternização e socialização ao término do quarto tempo de aula. Para viabilizar esse encerramento integrador, estima-se um aporte orçamentário calculado sob a base de *R\$ 12,00 a R\$ 15,00 por aluno inscrito*.
+Adicionalmente, como marco de culminância do projeto e celebração coletiva do percurso trilhado no Caderno de Conquistas, prevê-se um momento de confraternização e socialização ao término do quarto tempo de aula. Para viabilizar esse encerramento integrador, solicita-se à gestão escolar um aporte orçamentário calculado sob a base de *R\$ 12,00 a R\$ 15,00 por aluno inscrito*.
 
 O montante concedido será destinado à composição de uma mesa comunitária de lanches, abrangendo:
 - *Panificação e salgados assados:* minipães recheados, pães de queijo ou esfirras;
 - *Bebidas:* sucos integrais de frutas, refrigerantes e água mineral;
 - *Hortifrúti:* frutas frescas da estação, devidamente higienizadas e fracionadas (como melancia, uvas, maçãs e bananas).
 
-A adoção de um parâmetro de custo _per capita_ assegura previsibilidade e flexibilidade ao planejamento pedagógico, ajustando o investimento real com exatidão ao número efetivo de estudantes participantes.
+A adoção de um parâmetro de custo _per capita_ assegura previsibilidade e flexibilidade financeira à coordenação, ajustando o investimento real ao número efetivo de estudantes matriculados na atividade.
 
 // =====================================================================
 //  SEÇÃO 8: CONSIDERAÇÕES FINAIS E CONCLUSÃO
@@ -788,13 +796,13 @@ A adoção de um parâmetro de custo _per capita_ assegura previsibilidade e fle
 
 = Considerações Finais e Conclusão
 
-A concepção e execução da presente oficina reflete o compromisso com uma prática pedagógica contemporânea, crítica e rigorosa, capaz de articular conhecimentos científicos e tecnológicos às demandas formativas dos jovens do século XXI. Ao transformar um período habitualmente marcado pela descompressão e ociosidade em um espaço qualificado de autoria intelectual, a proposta responde com rigor técnico e sensibilidade formativa às exigências do mundo digital.
+A implementação da presente oficina pós-avaliações finais materializa o compromisso institucional do Centro Educacional Rico Talento (CERT) com uma educação inovadora, crítica e comprometida com a contemporaneidade. Ao transformar um período habitualmente marcado pela descompressão e ociosidade em um espaço qualificado de autoria intelectual, a proposta responde com rigor técnico e sensibilidade formativa às exigências do mundo digital.
 
 Longe de se restringir ao aprendizado instrumental de comandos de máquina, o trabalho mediado por _The Farmer Was Replaced_ consolida os pilares do construcionismo e da educação emancipatória. O estudante deixa de ser mero espectador passivo das tecnologias que o cercam para assumir o protagonismo como formulador de hipóteses, depurador de erros e arquiteto de soluções algorítmicas, integrando de maneira viva a ecologia vegetal, a matemática matricial e a ética digital.
 
 Do ponto de vista da gestão escolar, a intervenção caracteriza-se por sua alta viabilidade operacional e reduzido atrito logístico: não onera os laboratórios institucionais, prescinde de investimentos vultosos em infraestrutura física e estabelece uma previsão orçamentária módica e previsível voltada unicamente à culminância afetivo-social dos estudantes. O modelo adotado, pautado na aquisição legítima das licenças e na colaboração em pares (_Pair Programming_), reforça a cidadania e assegura que a autonomia conquistada permaneça como patrimônio cognitivo do aluno para além dos muros da escola.
 
-Esta proposta consolida, portanto, um modelo pedagógico autoral, rigoroso e replicável, pronto para implementação em ambientes escolares, projetos extracurriculares ou programas de formação continuada, evidenciando competências em design instrucional, articulação curricular com a BNCC e mediação docente centrada na autoria reflexiva do estudante.
+Submete-se, portanto, a presente proposta à apreciação da Coordenação Pedagógica e da Direção Escolar, reiterando a plena disposição para o alinhamento das etapas operacionais, a consolidação do calendário e o detalhamento das estratégias de comunicação junto às famílias dos estudantes interessados.
 
 // =====================================================================
 //  REFERÊNCIAS (ABNT NBR 6023:2018)

@@ -1,6 +1,9 @@
 import json
+import os
 import urllib.request
 import re
+
+PROJECT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 url = "https://steamcommunity.com/stats/2060160/achievements/"
 req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
@@ -20,7 +23,7 @@ for m in re.finditer(pattern, html):
     })
 
 print(f"Total parsed: {len(achievements)}")
-with open(r"c:\Users\nchnogueira\Documents\GitHub\TheFarmerWasReplaced\scripts\steam_achievements.json", "w", encoding="utf-8") as f:
+with open(os.path.join(PROJECT_DIR, "scripts", "steam_achievements.json"), "w", encoding="utf-8") as f:
     json.dump(achievements, f, indent=2, ensure_ascii=False)
 
 for a in achievements[:15]:

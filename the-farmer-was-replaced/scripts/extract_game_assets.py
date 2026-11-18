@@ -1,8 +1,9 @@
 import os
 import UnityPy
 
+PROJECT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 game_data_path = r"C:\Program Files (x86)\Steam\steamapps\common\The Farmer Was Replaced\TheFarmerWasReplaced_Data"
-output_dir = r"c:\Users\nchnogueira\Documents\GitHub\TheFarmerWasReplaced\images\game_assets"
+output_dir = os.path.join(PROJECT_DIR, "images", "game_assets")
 os.makedirs(output_dir, exist_ok=True)
 
 targets = [

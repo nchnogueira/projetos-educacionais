@@ -2,10 +2,11 @@ import os
 import json
 import urllib.request
 
-output_dir = r"c:\Users\nchnogueira\Documents\GitHub\TheFarmerWasReplaced\images\steam_badges"
+PROJECT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+output_dir = os.path.join(PROJECT_DIR, "images", "steam_badges")
 os.makedirs(output_dir, exist_ok=True)
 
-with open(r"c:\Users\nchnogueira\Documents\GitHub\TheFarmerWasReplaced\scripts\steam_achievements.json", "r", encoding="utf-8") as f:
+with open(os.path.join(PROJECT_DIR, "scripts", "steam_achievements.json"), "r", encoding="utf-8") as f:
     all_achievements = json.load(f)
 
 # Conquistas prioritárias no escopo da oficina
