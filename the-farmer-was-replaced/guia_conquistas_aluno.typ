@@ -235,27 +235,29 @@ else:
 
 == Regras da Cenoura e o Interruptor `till()`
 
-1. *Solo arado:* Cenouras só nascem em `Grounds.Soil` (use `till()` para arar).
-2. *Custo por semente:* Cada `plant(Entities.Carrot)` consome *Feno* e *Madeira* do estoque. Se algum zerar, a cenoura não planta.
+1. *Solo arado (`Grounds.Soil`):* Cenouras não germinam no gramado natural (`Grounds.Grassland`); o drone precisa preparar cada bloco com `till()`.
+2. *Custo por semente:* Cada `plant(Entities.Carrot)` consome *Feno (`Items.Hay`)* e *Madeira (`Items.Wood`)* do estoque. Se qualquer um dos dois zerar, o comando falha silenciosamente e o bloco fica vazio.
 
 #cuidado(title: "Armadilha do till(): ele é um interruptor!")[
-  Se o chão for `Grassland`, `till()` transforma em `Soil`. Mas se já for `Soil` e você chamar `till()` de novo na próxima volta, ele *desfaz o arado* e volta para `Grassland`!
+  Se o chão for `Grassland`, `till()` transforma em `Soil`. Mas se já for `Soil` e você chamar `till()` de novo na próxima volta do `while True:`, ele *desfaz o arado* e volta o chão para `Grassland`!
 ]
 
 *Como evitar o erro (escolha uma estratégia):*
-- *Opção 1 (`clear()` no início):* Chame `clear()` na 1ª linha (reseta tudo para grama e volta a `(0, 0)`) e are as colunas de cenoura *uma única vez* antes do `while True:`.
-- *Opção 2 (Sensor de solo):* Só are se ainda não for terra arada: `if get_ground_type() != Grounds.Soil: till()`.
+- *Opção 1 (`clear()` + preparo único):* Chame `clear()` na 1ª linha do programa (reseta o mapa para grama e volta o drone para `(0, 0)`) e faça uma varredura inicial *antes* do `while True:` para arar apenas as colunas de cenoura uma única vez.
+- *Opção 2 (Sensor de solo):* Dentro do loop, pergunte ao sensor antes de arar: `if get_ground_type() != Grounds.Soil: till()`. Assim o drone só ara se o chão ainda não estiver preparado.
 
 ```python
 clear()  # Reseta a fazenda na linha 1 do programa
 
-# Dividindo o 4x4 entre as 3 culturas com if / elif / else:
+# Exemplo da Opção 2 (sensor de solo) + divisão do 4x4 com if / elif / else:
 if get_pos_x() == 0:
-    # Coluna 0: Grama (Feno)
+    # Coluna 0: apenas colhe a Grama natural (gera Feno grátis)
 elif get_pos_x() == 1:
-    # Coluna 1: Arbusto (Madeira)
+    plant(Entities.Bush)  # Coluna 1: gera Madeira grátis
 else:
-    # Colunas 2 e 3: garantir Grounds.Soil e plantar Entities.Carrot
+    if get_ground_type() != Grounds.Soil:
+        till()
+    plant(Entities.Carrot)  # Colunas 2 e 3: consome Feno + Madeira
 ```
 
 #grid(
@@ -264,9 +266,10 @@ else:
   align: (left + horizon, center + horizon),
   [
     *Sua Missão na Conquista 03:*
-    1. Comece com `clear()` no topo do código.
-    2. Percorra todo o grid $4 times 4$ com `for` aninhados (`move(North)` e `move(East)`).
+    1. Comece com `clear()` no topo do código para partir sempre de um terreno limpo em `(0, 0)`.
+    2. Percorra todo o grid $4 times 4$ com dois laços `for` aninhados (`move(North)` dentro da coluna e `move(East)` ao final dela).
     3. Use `if / elif / else` com `get_pos_x()` para manter Grama (col 0), Arbusto (col 1) e Cenoura em solo arado (cols 2 e 3) sem desarar o solo.
+    4. Lembre-se de checar `if can_harvest(): harvest()` antes de replantar em cada casa.
   ],
   esquema-tabuleiro(
     titulo: "Meta 4×4 Sustentável",
@@ -332,19 +335,29 @@ else:
 == Xadrez com `% 2`, Água e Funções `def`
 
 #importante(title: "Penalidade de Vizinhança")[
-  Árvores plantadas lado a lado (Norte, Sul, Leste ou Oeste) dobram o tempo de crescimento para cada vizinha. Para crescer rápido, intercale *Árvores* e *Cenouras* em *padrão xadrez*.
+  Árvores plantadas lado a lado (Norte, Sul, Leste ou Oeste) dobram o tempo de crescimento para cada vizinha — uma árvore cercada por 4 outras demora $2^4 = 16$ vezes mais! Para crescer na velocidade máxima, intercale *Árvores* e *Cenouras* em *padrão xadrez*.
 ]
 
-- *Matemática do xadrez:* O operador `%` dá o resto da divisão. Se `(get_pos_x() + get_pos_y()) % 2 == 0`, a casa é par (plante `Entities.Tree`); senão, é ímpar (plante `Entities.Carrot`). Como ambas aceitam `Grounds.Soil`, você pode arar o grid todo!
-- *Irrigação inteligente:* `get_water()` retorna a umidade de `0.0` a `1.0`. Regar acelera o crescimento em até 5x, mas os tanques são limitados — só use `use_item(Items.Water)` quando `get_water() < 0.5`.
-- *Funções (`def`):* Empacote a lógica de cada casa dentro de uma função para deixar o loop principal limpo.
+- *Matemática do xadrez (`% 2`):* O operador `%` calcula o resto da divisão inteira (número par `% 2 == 0`; ímpar `% 2 == 1`). Somando coluna e linha em `(get_pos_x() + get_pos_y()) % 2 == 0`:
+  - Casa `(0, 0)`: $0 + 0 = 0$ (par $->$ `Entities.Tree`)
+  - Casa `(0, 1)`: $0 + 1 = 1$ (ímpar $->$ `Entities.Carrot`)
+  - Casa `(1, 1)`: $1 + 1 = 2$ (par $->$ `Entities.Tree`)
+  Como tanto `Tree` quanto `Carrot` crescem em `Grounds.Soil`, você pode arar o tabuleiro inteiro sem precisar trocar de solo.
+- *Irrigação inteligente (`get_water()`):* O sensor retorna a umidade de `0.0` (seco) a `1.0` (encharcado, até 5x mais rápido). Como a água evapora e os tanques `Items.Water` são limitados, só use `use_item(Items.Water)` quando `get_water() < 0.5` — você pode inclusive regar apenas nas casas de árvore para economizar ainda mais.
+- *Funções (`def`):* Empacotar a lógica da casa em uma função definida no topo do código deixa os laços `for` do loop principal curtos e fáceis de ler.
 
 ```python
 def cuidar_do_bloco():
-    # 1. Garantir solo arado (Grounds.Soil)
-    # 2. Se (get_pos_x() + get_pos_y()) % 2 == 0: plantar Tree, senão: Carrot
+    if can_harvest():
+        harvest()
+    if get_ground_type() != Grounds.Soil:
+        till()
+    # Use (get_pos_x() + get_pos_y()) % 2 == 0 para plantar Tree ou Carrot
     if get_water() < 0.5:
         use_item(Items.Water)
+
+# No loop principal (while True: -> for x -> for y), basta chamar:
+cuidar_do_bloco()
 ```
 
 #grid(
@@ -353,9 +366,10 @@ def cuidar_do_bloco():
   align: (left + horizon, center + horizon),
   [
     *Sua Missão na Conquista 04:*
-    1. Crie uma função `def` com a lógica do bloco (arado, plantio em xadrez e rega).
+    1. Crie uma função `def` no início do programa (após `clear()`) com a lógica de colheita, arado, plantio em xadrez e rega.
     2. Use `(get_pos_x() + get_pos_y()) % 2 == 0` para alternar `Tree` e `Carrot` sem nenhuma árvore encostada na outra.
     3. Regue com `use_item(Items.Water)` apenas quando `get_water() < 0.5`.
+    4. Chame sua função dentro da varredura `for` do grid $4 times 4$.
   ],
   esquema-tabuleiro(
     titulo: "Xadrez 4×4 + Água",
@@ -421,29 +435,35 @@ def cuidar_do_bloco():
 
 == As Regras da Abóbora
 
-1. *Fusão $N times N$:* Abóboras exigem `Grounds.Soil` e custam Cenouras (`Items.Carrot`). Quando *todas* as casas de um quadrado $N times N$ estão vivas e maduras ao mesmo tempo, elas se fundem em uma *Mega-Abóbora* que rende $n^3$ (até $5 times 5$) ou $6n^2$ (a partir de $6 times 6$) abóboras em um único `harvest()`.
-2. *Abóbora Morta (`Dead_Pumpkin`):* 20% das abóboras apodrecem ao crescer. Uma `Dead_Pumpkin` retorna `can_harvest() == False` e impede a fusão do quadrado.
+1. *Fusão $N times N$:* Abóboras exigem `Grounds.Soil` e consomem Cenouras (`Items.Carrot`) ao plantar. Uma abóbora isolada rende apenas 1 unidade, mas quando *todas* as casas de um quadrado $N times N$ ficam vivas e maduras ao mesmo tempo, elas se fundem em uma *Mega-Abóbora*:
+   - Até $5 times 5$, o rendimento é $n^3$ (um $3 times 3$ rende $27$ em vez de $9$; um $5 times 5$ rende $125$).
+   - A partir de $6 times 6$, o rendimento é $6n^2$ (um $6 times 6$ entrega $216$ abóboras em um único `harvest()`).
+2. *Abóbora Morta (`Dead_Pumpkin`):* 20% das abóboras apodrecem ao terminar de crescer. Uma `Dead_Pumpkin` retorna `can_harvest() == False` e abre um buraco que impede a fusão do quadrado.
 
 #cuidado(title: "Não colha durante a passada!")[
-  Se você usar `if can_harvest(): harvest()` em cada casa, a primeira abóbora madura será colhida e o quadrado nunca se fundirá.
+  Se você usar `if can_harvest(): harvest()` em cada casa, a primeira abóbora madura será colhida isoladamente e o quadrado nunca ficará completo para fundir.
 ]
 
 == Solução em 3 Etapas + `while not can_harvest():`
 
-Chamar `plant(Entities.Pumpkin)` em cima de uma `Dead_Pumpkin` a substitui por uma nova semente (e não estraga abóboras vivas). Use `while not can_harvest():` na 2ª passada para garantir que todas as casas fiquem vivas e maduras:
+A palavra `not` inverte o valor lógico (`not False` vira `True`). Como tanto uma abóbora ainda crescendo quanto uma `Dead_Pumpkin` retornam `can_harvest() == False`, o laço `while not can_harvest():` faz o drone *ficar parado na casa* replantando e regando até que ela fique viva e madura (`True`).
+
+Chamar `plant(Entities.Pumpkin)` sobre uma `Dead_Pumpkin` a substitui na hora — e, se a abóbora já estiver viva crescendo, o comando não a destrói nem gasta semente extra.
 
 ```python
-# Na 2ª passada, o drone só avança quando a casa atual estiver viva e madura:
+# Na 2ª passada, o drone só avança para a próxima casa quando a atual estiver viva e madura:
 while not can_harvest():
     plant(Entities.Pumpkin)
     if get_water() < 0.5:
         use_item(Items.Water)
+
+# Dica: organize a Etapa 1 (semear_tudo) e a Etapa 2 (inspecionar) em funções com def!
 ```
 
 *Sua Missão Final na Conquista 05 (3 Etapas dentro do `while True:`):*
-1. *Etapa 1 — Semear tudo:* Percorra todo o grid arando o solo (`Grounds.Soil`) e plantando `Entities.Pumpkin` em todas as casas (sem colher).
-2. *Etapa 2 — Inspecionar e replantar:* Percorra o grid novamente executando `while not can_harvest():` em cada casa para substituir as `Dead_Pumpkin` até todas amadurecerem e fundirem na Mega-Abóbora.
-3. *Etapa 3 — Colheita única:* Após terminar a 2ª passada, execute um único `harvest()` para colher a Mega-Abóbora inteira de uma vez!
+1. *Etapa 1 — Semear tudo:* Percorra todas as colunas e linhas do grid garantindo `Grounds.Soil` e plantando `Entities.Pumpkin` em todas as casas (*sem chamar `harvest()`*).
+2. *Etapa 2 — Inspecionar e replantar:* Percorra o grid inteiro novamente executando o bloco `while not can_harvest():` em cada casa. Quando o drone terminar esta 2ª passada, 100% das casas estarão vivas e maduras e a Mega-Abóbora terá se fundido.
+3. *Etapa 3 — Colheita única:* Logo após o término da 2ª passada (fora dos laços `for`), execute um único `harvest()` para colher a Mega-Abóbora inteira de uma vez e reiniciar o ciclo!
 
 #espaco-adesivo(
   titulo-conquista: "Selo: Criador de Mega-Abóboras & Funções!",
