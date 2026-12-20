@@ -10,13 +10,16 @@
   author: ("Nícolas Chenquel Nogueira",),
 )
 
+#let serif-font = ("Times New Roman", "Liberation Serif")
+#let mono-font = ("IBM Plex Mono", "Courier New", "Liberation Mono")
+
 #set page(
   paper: "a4",
-  margin: (top: 3cm, left: 3cm, bottom: 2.2cm, right: 2cm),
+  margin: (top: 2.5cm, left: 2.5cm, bottom: 2cm, right: 2cm),
   header: context {
     let pg = here().page()
     if pg > 1 {
-      set text(font: "Times New Roman", size: 9.5pt)
+      set text(font: serif-font, size: 9pt)
       grid(
         columns: (1fr, auto),
         align(left)[#emph[Portfólio Docente • Projeto Pedagógico Interdisciplinar: Feira de Ciências Integrada]],
@@ -29,7 +32,7 @@
   footer: context {
     let pg = here().page()
     if pg > 1 {
-      set text(font: "Times New Roman", size: 8.5pt, fill: luma(80))
+      set text(font: serif-font, size: 8.2pt, fill: luma(80))
       line(length: 100%, stroke: 0.4pt + luma(140))
       v(-2pt)
       grid(
@@ -42,28 +45,28 @@
 )
 
 #set text(
-  font: "Times New Roman",
-  size: 11.5pt,
+  font: serif-font,
+  size: 10.5pt,
   lang: "pt",
   region: "br",
 )
 
 #set par(
   justify: true,
-  leading: 0.8em,
-  spacing: 0.92em,
-  first-line-indent: (amount: 1.25cm, all: true),
+  leading: 0.58em,
+  spacing: 0.72em,
+  first-line-indent: (amount: 1.0cm, all: true),
 )
 
 // Numeração progressiva de seções (ABNT NBR 6024)
 #set heading(numbering: "1.1")
 
 #show heading.where(level: 1): it => {
-  v(1.0em)
+  v(0.85em)
   block(
-    below: 0.75em,
+    below: 0.55em,
     sticky: true,
-    text(font: "Times New Roman", size: 12pt, weight: "bold")[
+    text(font: serif-font, size: 11.5pt, weight: "bold")[
       #if it.numbering != none [#counter(heading).display() #h(6pt)]
       #upper(it.body)
     ],
@@ -71,11 +74,11 @@
 }
 
 #show heading.where(level: 2): it => {
-  v(0.8em)
+  v(0.65em)
   block(
-    below: 0.55em,
+    below: 0.42em,
     sticky: true,
-    text(font: "Times New Roman", size: 11.5pt, weight: "bold")[
+    text(font: serif-font, size: 10.8pt, weight: "bold")[
       #if it.numbering != none [#counter(heading).display() #h(6pt)]
       #it.body
     ],
@@ -83,27 +86,27 @@
 }
 
 #show heading.where(level: 3): it => {
-  v(0.6em)
+  v(0.5em)
   block(
-    below: 0.4em,
+    below: 0.35em,
     sticky: true,
-    text(font: "Times New Roman", size: 11pt, weight: "bold", style: "italic")[
+    text(font: serif-font, size: 10.5pt, weight: "bold", style: "italic")[
       #if it.numbering != none [#counter(heading).display() #h(6pt)]
       #it.body
     ],
   )
 }
 
-#show raw.where(block: false): set text(font: ("IBM Plex Mono", "Courier New"), size: 0.86em)
+#show raw.where(block: false): set text(font: mono-font, size: 0.85em)
 #show figure.where(kind: table): set figure.caption(position: top)
-#show figure.caption: set text(font: "Times New Roman", size: 9.5pt)
+#show figure.caption: set text(font: serif-font, size: 9pt)
 
 // Função para Citação Direta Longa (> 3 linhas) conforme ABNT NBR 10520
 #let citacao-longa(body) = {
-  block(breakable: false, width: 100%, above: 0.45em, below: 0.45em)[
-    #pad(left: 4cm)[
-      #set text(font: "Times New Roman", size: 10pt)
-      #set par(justify: true, leading: 0.55em, spacing: 0.65em, first-line-indent: 0cm)
+  block(breakable: false, width: 100%, above: 0.4em, below: 0.4em)[
+    #pad(left: 3.5cm)[
+      #set text(font: serif-font, size: 9.5pt)
+      #set par(justify: true, leading: 0.48em, spacing: 0.55em, first-line-indent: 0cm)
       #body
     ]
   ]
@@ -126,27 +129,27 @@
   block(
     breakable: false,
     width: 100%,
-    stroke: (left: 2.2pt + luma(70), rest: 0.45pt + luma(165)),
+    stroke: (left: 2pt + luma(70), rest: 0.4pt + luma(165)),
     fill: luma(252),
-    inset: (x: 8pt, y: 6.5pt),
-    above: 0.45em,
-    below: 0.55em,
+    inset: (x: 7pt, y: 4.8pt),
+    above: 0.32em,
+    below: 0.36em,
   )[
-    #set text(size: 9.3pt)
-    #set par(justify: true, leading: 0.52em, spacing: 0.35em, first-line-indent: 0cm)
+    #set text(size: 8.6pt)
+    #set par(justify: true, leading: 0.42em, spacing: 0.28em, first-line-indent: 0cm)
     #grid(
       columns: (1fr, auto),
       column-gutter: 8pt,
       [*#codigo — #titulo*],
-      [#text(size: 8.4pt, fill: luma(55))[*#ano* | Nível: #nivel]],
+      [#text(size: 8pt, fill: luma(55))[*#ano* | Nível: #nivel]],
     )
-    #v(2pt)
-    #line(length: 100%, stroke: 0.35pt + luma(180))
-    #v(2pt)
-    *Área principal:* #area #h(8pt) | #h(8pt) *Pontes interdisciplinares:* #interdisc \
-    *Pergunta investigativa / objetivo:* #objetivo \
-    *Materiais básicos:* #materiais \
-    *Rascunho do procedimento e variáveis:* #procedimento \
+    #v(1.5pt)
+    #line(length: 100%, stroke: 0.3pt + luma(180))
+    #v(1.5pt)
+    *Área:* #area #h(6pt) | #h(6pt) *Interdisciplinaridade:* #interdisc \
+    *Pergunta / objetivo:* #objetivo \
+    *Materiais:* #materiais \
+    *Procedimento e variáveis:* #procedimento \
     *Conceito central:* #conceito
     #if seguranca != none [
       \ *Segurança:* #text(fill: luma(40))[#seguranca]
@@ -165,12 +168,12 @@
     column-gutter: 12pt,
     align: (left + bottom, right + bottom),
     [
-      #text(font: "Times New Roman", size: 10pt, weight: "bold", tracking: 0.8pt)[PORTFÓLIO DOCENTE • PROPOSTA PEDAGÓGICA]\
+      #text(font: serif-font, size: 9.5pt, weight: "bold", tracking: 0.8pt)[PORTFÓLIO DOCENTE • PROPOSTA PEDAGÓGICA]\
       #v(2pt)
-      #text(font: "Times New Roman", size: 9pt, style: "italic", fill: luma(90))[Ensino Fundamental (6º ao 9º Ano) • Ciências da Natureza e Interdisciplinaridade]
+      #text(font: serif-font, size: 8.8pt, style: "italic", fill: luma(90))[Ensino Fundamental (6º ao 9º Ano) • Ciências da Natureza e Interdisciplinaridade]
     ],
     [
-      #text(font: "Times New Roman", size: 9pt, weight: "bold", fill: luma(80))[PROJETO AUTORAL]
+      #text(font: serif-font, size: 8.8pt, weight: "bold", fill: luma(80))[PROJETO AUTORAL]
     ],
   )
   #v(5pt)
@@ -524,7 +527,7 @@ A seguir, apresentam-se os rascunhos técnicos mínimos de cada experimento, est
   "Como verificar experimentalmente se o percentual de etanol na gasolina está dentro da faixa legal?",
   "Proveta graduada de 100 mL com tampa (ou tubo de vidro graduado), 50 mL de gasolina comum, 50 mL de solução aquosa de sal de cozinha (NaCl), conta-gotas e óculos de proteção.",
   "Colocar 50 mL de gasolina na proveta e registrar o volume inicial. Adicionar 50 mL de água salgada, tampar e inverter suavemente 10 vezes (evitando agitação excessiva). Deixar em repouso até a separação nítida das duas fases. Ler o aumento do volume da fase aquosa e calcular: % etanol = (volume transferido / 50) × 100.",
-  "Polaridade molecular e interação por ligações de hidrogênio: o etanol é solúvel tanto na gasolina quanto na água, mas migra preferencialmente para a fase aquosa salina (efeito *salting-out*).",
+  [Polaridade molecular e interação por ligações de hidrogênio: o etanol é solúvel tanto na gasolina quanto na água, mas migra preferencialmente para a fase aquosa salina (efeito #emph[salting-out]).],
   seguranca: "Substância inflamável e volátil: manipulação restrita ao docente em área bem ventilada, longe de faíscas ou calor; armazenar resíduo para descarte adequado."
 )
 
@@ -538,7 +541,7 @@ A seguir, apresentam-se os rascunhos técnicos mínimos de cada experimento, est
   "Física",
   "Matemática (ângulos de incidência e reflexão) e Arte (iluminação e simetria).",
   "Como um feixe de luz muda de direção ao atingir espelhos ou atravessar água e jatos líquidos?",
-  "Ponteira laser de baixa potência (Classe 2, \< 1 mW), espelho plano, transferidor, recipiente transparente com água e algumas gotas de leite (ou caixa com fumaça leve/pó de giz), garrafa PET com furo lateral.",
+  [Ponteira laser de baixa potência (Classe 2, < 1 mW), espelho plano, transferidor, recipiente transparente com água e algumas gotas de leite (ou caixa com fumaça leve/pó de giz), garrafa PET com furo lateral.],
   "Estação A: incidir o laser em um espelho sobre transferidor e confirmar que o ângulo de incidência iguala o de reflexão. Estação B: direcionar o feixe para a água com gotas de leite e observar o desvio (refração). Estação C: apontar o laser através de uma garrafa cheia d'água alinhado ao furo lateral para demonstrar a reflexão interna total guiando a luz no jato d'água.",
   "Propagação retilínea da luz, leis da reflexão e refração (Snell-Descartes) e princípio físico utilizado na fibra óptica de telecomunicações.",
   seguranca: "Proibir qualquer direcionamento do feixe aos olhos; manter o trajeto do laser abaixo da altura da cintura e voltado para anteparo fosco."
@@ -595,8 +598,8 @@ A seguir, apresentam-se os rascunhos técnicos mínimos de cada experimento, est
   "Matemática (isolamento algébrico, raiz quadrada, média e erro percentual).",
   "É possível medir a aceleração da gravidade local usando apenas barbante, uma massa e um cronômetro?",
   "Suporte estável (tripé ou barra fixa), barbante inextensível, pequenas massas (porcas ou pesos de metal), régua/trena e cronômetro (ou celular).",
-  "Montar pêndulos com três comprimentos distintos (ex.: 0,40 m; 0,60 m; 0,80 m). Puxar a massa com ângulo pequeno (< 15°), soltar e cronometrar 10 oscilações completas; dividir por 10 para obter o período médio $T$ (reduzindo erro humano). Calcular a gravidade por $g = (4 pi^2 L) / T^2$ e comparar com o valor de referência ($9,81 "m/s"^2$), discutindo fontes de erro. Testar também duas massas diferentes no mesmo comprimento para comprovar a independência da massa.",
-  "Conservação de energia mecânica e movimento harmônico simples: para pequenas amplitudes, o período depende apenas do comprimento $L$ e da gravidade local $g$.",
+  [Montar pêndulos com três comprimentos distintos (ex.: 0,40 m; 0,60 m; 0,80 m). Puxar a massa com ângulo pequeno (< 15°), soltar e cronometrar 10 oscilações completas; dividir por 10 para obter o período médio $T$ (reduzindo erro humano). Calcular a gravidade por $g = (4 pi^2 L) / T^2$ e comparar com o valor de referência ($9,81 "m/s"^2$), discutindo fontes de erro. Testar também duas massas diferentes no mesmo comprimento para comprovar a independência da massa.],
+  [Conservação de energia mecânica e movimento harmônico simples: para pequenas amplitudes, o período depende apenas do comprimento $L$ e da gravidade local $g$.],
   seguranca: "Fixar bem o suporte para evitar queda da massa durante a oscilação."
 )
 
@@ -739,7 +742,7 @@ A seguir, apresentam-se os rascunhos técnicos mínimos de cada experimento, est
   "Matemática (geometria de triângulos, rigidez e razão carga máxima/massa).",
   "Por que pontes usam estruturas em forma de triângulos (treliças) em vez de quadrados?",
   "Palitos de picolé (ou espaguete grosso), cola branca/cola quente, barbante, balança, suporte entre duas mesas, balde leve e pesos padronizados (garrafas com água ou sacos de areia medidos).",
-  "Cada equipe projeta e constrói uma ponte respeitando um vão livre fixo (ex.: 40 cm) e um limite de material/massa. Pesar a ponte antes do teste. Durante a feira, suspender o balde no centro da ponte e acrescentar pesos gradualmente até a deformação ou ruptura. Calcular a *eficiência estrutural* (carga suportada / massa da ponte) e comparar geometrias de treliça.",
+  [Cada equipe projeta e constrói uma ponte respeitando um vão livre fixo (ex.: 40 cm) e um limite de material/massa. Pesar a ponte antes do teste. Durante a feira, suspender o balde no centro da ponte e acrescentar pesos gradualmente até a deformação ou ruptura. Calcular a *eficiência estrutural* (carga suportada / massa da ponte) e comparar geometrias de treliça.],
   "Distribuição de forças de tração e compressão em sólidos; estabilidade geométrica indeformável do triângulo em projetos de engenharia civil.",
   seguranca: "Manter área de segurança sob o balde e usar óculos de proteção no momento próximo à ruptura."
 )
@@ -858,12 +861,12 @@ Mais do que premiar protótipos perfeitos, o êxito do projeto reside em despert
 
 #v(1.0em)
 #block(below: 0.7em, sticky: true)[
-  #text(font: "Times New Roman", size: 11.5pt, weight: "bold")[REFERÊNCIAS]
+  #text(font: serif-font, size: 11pt, weight: "bold")[REFERÊNCIAS]
 ]
 
 #block[
-  #set par(justify: false, leading: 0.56em, spacing: 0.75em, first-line-indent: 0cm)
-  #set text(font: "Times New Roman", size: 10.5pt)
+  #set par(justify: false, leading: 0.5em, spacing: 0.65em, first-line-indent: 0cm)
+  #set text(font: serif-font, size: 10pt)
 
   BRASIL. Ministério da Educação. *Base Nacional Comum Curricular*: Educação é a Base. Brasília, DF: MEC, 2018.
 
