@@ -16,8 +16,8 @@ O documento integra conteúdos de **Ciências da Natureza** (Química, Física, 
 
 ## Arquivos e Entregáveis
 
-- **[`proposta_feira_ciencias_portfolio.typ`](proposta_feira_ciencias_portfolio.typ)**: proposta pedagógica completa, fundamentação teórico-normativa (alinhada à BNCC) e catálogo com 24 experimentos diagramados em padrão ABNT.
-- `proposta_feira_ciencias_portfolio.pdf`: gerado localmente após compilação com Typst.
+- **[`proposta_feira_ciencias_portfolio.pdf`](proposta_feira_ciencias_portfolio.pdf)** ([`.typ`](proposta_feira_ciencias_portfolio.typ)): proposta pedagógica completa (12 páginas), fundamentação teórico-normativa (alinhada à BNCC) e catálogo com 24 experimentos diagramados em padrão ABNT.
+- **[`guia_experimentos_aluno.pdf`](guia_experimentos_aluno.pdf)** ([`.typ`](guia_experimentos_aluno.typ)): caderno de roteiros experimentais do aluno (25 páginas: 1 capa com índice + 24 fichas individuais **folha a folha**), contendo pergunta norteadora, espaço para hipótese, checklist de materiais, cuidados de segurança, passo a passo, tabela de registro, perguntas investigativas e dica conceitual para o pôster.
 
 ---
 
@@ -36,4 +36,5 @@ Execute o comando a partir desta pasta (`feira-de-ciencias-integrada/`):
 
 ```bash
 typst compile proposta_feira_ciencias_portfolio.typ
+typst compile guia_experimentos_aluno.typ
 ```
